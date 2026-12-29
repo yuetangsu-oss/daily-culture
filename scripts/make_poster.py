@@ -43,16 +43,22 @@ def rounded_photo(src,xy,size,radius=14):
     photo=ImageOps.fit(Image.open(src).convert('RGB'),size,method=Image.Resampling.LANCZOS)
     mask=Image.new('L',size,0);ImageDraw.Draw(mask).rounded_rectangle((0,0,size[0]-1,size[1]-1),radius,fill=255)
     im.paste(photo,xy,mask)
-# Header
+# Header: reuse the journal cover, preserve the three-card poster composition.
 d.rectangle((0,0,W,286),fill=green)
-d.ellipse((852,-90,1180,238),outline='#44615a',width=2)
-d.ellipse((900,-42,1132,190),outline='#44615a',width=2)
-d.ellipse((947,5,1085,143),outline='#44615a',width=2)
-text(62,42,'CULTURE COMPASS',25,gold,'bold')
-text(1018,43,'VOL. '+str(issue['number']).zfill(3),27,gold,'bold','rt')
-text(62,95,'每日精神旅行',66,'#f9edce','serif')
-text(65,191,date.replace('-',' / '),31,'#d2ded4')
-text(1018,196,'电影 · 阅读 · 音乐',30,'#d2ded4','sans','rt')
+cover_path=root/'assets/brand/gathering-light.jpg'
+if cover_path.exists():
+    cover=ImageOps.fit(Image.open(cover_path).convert('RGB'),(690,286),method=Image.Resampling.LANCZOS,centering=(0.78,0.85))
+    blend=Image.new('L',cover.size,255)
+    bd=ImageDraw.Draw(blend)
+    for col in range(190):
+        val=round(255*col/189)
+        bd.line((col,0,col,285),fill=val)
+    im.paste(cover,(390,0),blend)
+    d=ImageDraw.Draw(im)
+text(62,42,'GATHERING LIGHT',25,gold,'bold')
+text(1018,43,'VOL. '+str(issue['number']).zfill(3),27,'#f9edce','bold','rt')
+text(62,95,'人间拾光',76,'#f9edce','serif')
+text(65,194,date.replace('-',' / '),31,'#d2ded4')
 # Theme
 theme=issue['theme']
 themef=fit_font(theme,954,47,30,'serif')
@@ -80,7 +86,7 @@ for index,item in enumerate(issue['items']):
         d.text((x,top+178+n*36),line,font=f,fill=ink,anchor='lt')
 # footer
 d.line((62,1478,1018,1478),fill='#b8bbae',width=2)
-text(62,1501,'世界很大，每天认识一点。',28,green,'bold')
+text(62,1501,'每日拾取一点人间的光亮与温情。',28,green,'bold')
 text(62,1550,'yuetangsu-oss.github.io/daily-culture/',24,muted)
 text(1018,1551,'原创主题插画 · 非官方封面',22,muted,'sans','rt')
 out=root/issue['poster'];out.parent.mkdir(parents=True,exist_ok=True)

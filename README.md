@@ -24,7 +24,7 @@
 原创主题插画应明确标明非官方封面，不冒充官方海报、图书封面或唱片封面。
 期次的 poster 字段指向同一期竖版 JPEG 分享海报，网页提供查看和保存。
 命名：assets/covers/YYYY-MM-DD/film.jpg、book.jpg、song.jpg；assets/posters/YYYY-MM-DD.jpg。
-可用 scripts/make_poster.py YYYY-MM-DD 渲染统一版式。新版海报为 1080 × 1620，使用品牌封面和三张黑白横图。每项可用 posterNote 提供短评，建议 30–42 字，超出排版空间时脚本会提示精简。依赖 Python Pillow，macOS 默认使用系统宋体和苹方，Linux 使用 Noto Sans/Serif CJK。可用 CJK_SANS、CJK_SERIF 指定字体路径。
+可用 scripts/make_poster.py YYYY-MM-DD 渲染统一版式。新版海报为 1080 × 1920，使用品牌封面和三张黑白横图。每项可用 posterNote 提供短评，建议 30–42 字，超出排版空间时脚本会提示精简。依赖 Python Pillow，macOS 默认使用系统宋体和苹方，Linux 使用 Noto Sans/Serif CJK。可用 CJK_SANS、CJK_SERIF 指定字体路径。
 
 
 ## 设计档案

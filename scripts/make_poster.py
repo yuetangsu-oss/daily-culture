@@ -8,7 +8,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
-WIDTH, HEIGHT = 1080, 1620
+WIDTH, HEIGHT = 1080, 1920
 PAPER, INK, MUTED, WHITE = '#f7f6f2', '#20201e', '#605f5a', '#fbf8ee'
 LABELS = {'film': '电影', 'book': '书籍', 'song': '音乐'}
 NOTO = Path('/usr/share/fonts/opentype/noto')
@@ -82,21 +82,22 @@ def render(issue):
     text(52, 407, f"第 {issue['number']:03d} 期     {issue['date'].replace('-', ' / ')}", 25, color=MUTED)
     text(50, 452, issue['theme'], 53, 'serif', width=980)
 
+    row_height = (HEIGHT - 546) // 3
     for i, item in enumerate(issue['items']):
-        top = 546 + i * 358
+        top = 546 + i * row_height
         draw.line((52, top, 1028, top), fill='#c9c7bf')
         left, x = (52, 568) if i % 2 == 0 else (548, 52)
-        photo(item['cover'], left, top + 44, (480, 270))
-        text(x, top+38, LABELS[item['type']], 24, 'serif', MUTED)
-        text(x, top+77, item['title'], 46, 'serif', width=460)
+        photo(item['cover'], left, top + (row_height - 270) // 2, (480, 270))
+        text(x, top+56, LABELS[item['type']], 24, 'serif', MUTED)
+        text(x, top+105, item['title'], 46, 'serif', width=460)
         original = item.get('original', '')
-        text(x, top+133, original, 29, 'italic' if original.isascii() else 'sans', MUTED, 460)
+        text(x, top+170, original, 29, 'italic' if original.isascii() else 'sans', MUTED, 460)
         meta = '   '.join(str(item[k]) for k in ('creator', 'year') if item.get(k))
-        text(x, top+176, meta, 23, color=MUTED, width=460)
+        text(x, top+224, meta, 23, color=MUTED, width=460)
         note = item.get('posterNote') or item['reason']
         for size in range(28, 19, -1):
             lines = lines_for(note, font('sans', size), 460)
-            if len(lines) * (size + 11) <= 117:
+            if (len(lines) - 1) * (size + 20) + size <= 144:
                 break
         else:
             raise ValueError(f"请缩短《{item['title']}》的 posterNote")
@@ -107,7 +108,7 @@ def render(issue):
                 break
             lines = shorter
         for n, line in enumerate(lines):
-            text(x, top+216+n*(size+11), line, size, color='#34332f')
+            text(x, top+283+n*(size+20), line, size, color='#34332f')
     return poster
 
 

@@ -11,7 +11,7 @@
 - `assets/brand/gathering-light.jpg`：人间拾光品牌封面。原生黑白胶片摄影，朦胧光束照向人物。
 - `assets/covers/YYYY-MM-DD/`：作品封面，首页显示 16:9 横图。
 - `design/`、`style.css`、`assets/design/`：独立的视觉札记及九幅黑白摄影示例；首页改动不应影响此页。
-- `scripts/make_poster.py`、`assets/posters/`：独立的首期及后续分享海报。当前网站迭代不改动海报样式或现有海报，除非明确要求。
+- `scripts/make_poster.py`、`assets/posters/`：后续各期沿用已定稿的宽幅摄影版，见 [海报规范](assets/posters/README.md)。刊名右侧保留透明光影小图，海报不排每日主题。每期只生成当天的海报，未经要求不改旧期。
 
 ## 视觉原则
 

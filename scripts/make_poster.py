@@ -8,8 +8,11 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
-WIDTH, HEIGHT = 1080, 1920
-PAPER, INK, MUTED, WHITE = '#f7f6f2', '#20201e', '#605f5a', '#fbf8ee'
+SCALE = 2
+WIDTH, MARGIN, HEADER, ROW = 1080, 80, 426, 770
+RIGHT = WIDTH - MARGIN
+TEXT_WIDTH = RIGHT - MARGIN
+PAPER, INK, MUTED, WHITE = '#f7f6f2', '#20201e', '#504f4b', '#fbf8ee'
 LABELS = {'film': '电影', 'book': '书籍', 'song': '音乐'}
 NOTO = Path('/usr/share/fonts/opentype/noto')
 MAC = Path('/System/Library/Fonts')
@@ -40,82 +43,106 @@ def font(kind, size):
         return ImageFont.truetype(str(path), size)
 
 
-def lines_for(value, face, width):
-    if "\n" in value:
-        return [line for part in value.splitlines() for line in lines_for(part, face, width)]
-    lines, line = [], ''
-    for char in value:
-        if line and face.getlength(line + char) > width:
-            if char in '，。？！、；：）》”' or line[-1] in '（《“':
-                lines.append(line[:-1])
-                line = line[-1]
-            else:
-                lines.append(line)
-                line = ''
-        line += char
-    return lines + [line]
+def note_lines(item):
+    """Prefer sentence boundaries, then clauses, then balanced Chinese lines."""
+    note = (item.get('posterNote') or item['reason']).strip()
+    face = font('sans', 43 * SCALE)
+
+    def fits(line):
+        return face.getlength(line) <= TEXT_WIDTH * SCALE
+
+    lines = [line.strip() for line in note.splitlines() if line.strip()]
+    if len(lines) == 2 and all(map(fits, lines)):
+        return lines
+    value = ''.join(lines)
+    if fits(value):
+        return [value]
+    if face.getlength(value) <= 2 * TEXT_WIDTH * SCALE:
+        candidates = []
+        for i in range(1, len(value)):
+            a, b = value[:i].rstrip(), value[i:].lstrip()
+            if a[-1] in '（《“「' or b[0] in '，。？！、；：）》”」':
+                continue
+            if a[-1].isascii() and b[0].isascii() and not value[i].isspace():
+                continue
+            if fits(a) and fits(b):
+                rank = 0 if a[-1] in '。？！' else 1 if a[-1] in '，；、' else 2
+                candidates.append((rank, abs(face.getlength(a) - face.getlength(b)), [a, b]))
+        if candidates:
+            return min(candidates)[2]
+    raise ValueError(f"请为《{item['title']}》精简 posterNote，每行约 21 个汉字，最多两行")
 
 
 def render(issue):
-    poster = Image.new('RGB', (WIDTH, HEIGHT), PAPER)
+    by_type = {item['type']: item for item in issue['items']}
+    if len(issue['items']) != 3 or by_type.keys() != LABELS.keys():
+        raise ValueError('每期需包含电影、书籍、音乐各一件')
+    height = HEADER + ROW * len(LABELS)
+    poster = Image.new('RGB', (WIDTH * SCALE, height * SCALE), PAPER)
     draw = ImageDraw.Draw(poster)
 
-    def text(x, y, value, size, kind='sans', color=INK, width=None):
-        face = font(kind, size)
-        while width and face.getlength(value) > width:
+    def text(x, y, value, size, kind='sans', color=INK, tracking=0, align='l',
+             limit=TEXT_WIDTH, minimum=28):
+        if not value:
+            return
+        while True:
+            face = font(kind, size * SCALE)
+            width = face.getlength(value) + tracking * SCALE * (len(value) - 1)
+            if width <= limit * SCALE:
+                break
+            if size <= minimum:
+                raise ValueError(f'文字过长，请检查海报排版：{value}')
             size -= 1
-            if size < 19:
-                raise ValueError(f'文字过长，请精简：{value}')
-            face = font(kind, size)
-        draw.text((x, y), value, font=face, fill=color, anchor='lt')
+        x = x * SCALE - {'l': 0, 'c': width / 2, 'r': width}[align]
+        baseline = y * SCALE - face.getbbox(value, anchor='ls')[1]
+        if not tracking:
+            draw.text((x, baseline), value, font=face, fill=color, anchor='ls')
+            return
+        for char in value:
+            draw.text((x, baseline), char, font=face, fill=color, anchor='ls')
+            x += face.getlength(char) + tracking * SCALE
 
-    def photo(path, x, y, size, center=(.5, .5)):
-        with Image.open(ROOT / path) as src:
-            poster.paste(ImageOps.fit(src.convert('RGB'), size,
-                                      Image.Resampling.LANCZOS, centering=center), (x, y))
+    text(MARGIN, 64, '硅基棠', 36, 'serif', tracking=2)
+    date = issue['date'].replace('-', ' / ')
+    text(RIGHT, 67, f"第 {issue['number']:03d} 期     {date}", 32, color=MUTED, align='r')
+    with Image.open(ROOT / 'assets/brand/light-vignette.png') as art:
+        mark = ImageOps.contain(art, (216 * SCALE, 216 * SCALE), Image.Resampling.LANCZOS)
+        poster.paste(mark, (768 * SCALE, 116 * SCALE), mark)
+    text(540, 157, '人间拾光', 103, 'serif', tracking=14, align='c')
+    text(540, 308, '每日拾取一点人间的光亮与温情。', 33, 'serif', MUTED, 2, 'c')
 
-    photo('assets/brand/gathering-light.jpg', 0, 0, (WIDTH, 372), (.5, .89))
-    text(52, 30, '硅基棠', 31, 'serif', WHITE)
-    for i, char in enumerate('人间拾光'):
-        draw.text((64 + 105*i, 194), char, font=font('serif', 92), fill=WHITE, anchor='ls')
-    text(68, 236, '每日拾取一点人间的光亮与温情。', 27, 'serif', '#e7e2d8')
-    text(52, 407, f"第 {issue['number']:03d} 期     {issue['date'].replace('-', ' / ')}", 25, color=MUTED)
-    text(50, 452, issue['theme'], 53, 'serif', width=980)
-
-    row_height = (HEIGHT - 546) // 3
-    for i, item in enumerate(issue['items']):
-        top = 546 + i * row_height
-        draw.line((52, top, 1028, top), fill='#c9c7bf')
-        left, x = (52, 568) if i % 2 == 0 else (548, 52)
-        photo(item['cover'], left, top + (row_height - 270) // 2, (480, 270))
-        text(x, top+56, LABELS[item['type']], 24, 'serif', MUTED)
-        text(x, top+105, item['title'], 46, 'serif', width=460)
-        original = item.get('original', '')
-        text(x, top+170, original, 29, 'italic' if original.isascii() else 'sans', MUTED, 460)
-        meta = '   '.join(str(item[k]) for k in ('creator', 'year') if item.get(k))
-        text(x, top+224, meta, 23, color=MUTED, width=460)
-        note = item.get('posterNote') or item['reason']
-        for size in range(28, 19, -1):
-            lines = lines_for(note, font('sans', size), 460)
-            if (len(lines) - 1) * (size + 20) + size <= 144:
-                break
-        else:
-            raise ValueError(f"请缩短《{item['title']}》的 posterNote")
-        # Balance the last line without adding another row.
-        for width in range(450, 390, -10):
-            shorter = lines_for(note, font('sans', size), width)
-            if len(shorter) > len(lines):
-                break
-            lines = shorter
-        for n, line in enumerate(lines):
-            text(x, top+283+n*(size+20), line, size, color='#34332f')
+    for i, (category, label) in enumerate(LABELS.items()):
+        item = by_type[category]
+        y = HEADER + i * ROW
+        right = category == 'book'
+        align = 'r' if right else 'l'
+        x = RIGHT - 46 if right else MARGIN + 46
+        with Image.open(ROOT / item['cover']) as src:
+            photo = ImageOps.fit(src.convert('RGB'), (TEXT_WIDTH * SCALE, 410 * SCALE),
+                                 Image.Resampling.LANCZOS, centering=(.5, (.63, .69, .47)[i]))
+        # Darken only the caption side of each photograph.
+        ramp = Image.new('L', (photo.width, 1))
+        distances = (col / photo.width for col in range(photo.width))
+        ramp.putdata([round(255 * (.68 * min(1, max(0, (.65 - (1-a if right else a)) / .40))))
+                      for a in distances])
+        photo.paste('#10100f', (0, 0, *photo.size), ramp.resize(photo.size))
+        poster.paste(photo, (MARGIN * SCALE, y * SCALE))
+        text(x, y+78, label, 36, 'serif', WHITE, 5, align)
+        text(x, y+159, item['title'], 75, 'serif', WHITE, 3, align, limit=720, minimum=40)
+        original = item.get('original') or ''
+        text(x, y+279, original, 44, 'italic' if original.isascii() else 'serif',
+             WHITE, align=align, limit=800)
+        text(MARGIN, y+462, item['creator'], 35, color=MUTED, limit=760)
+        text(RIGHT, y+462, str(item.get('year') or ''), 35, color=MUTED, align='r', limit=140)
+        for j, line in enumerate(note_lines(item)):
+            text(MARGIN, y+552+j*74, line, 43)
     return poster
 
 
 if __name__ == '__main__':
-    data = json.loads((ROOT / 'data/recommendations.json').read_text())
+    data = json.loads((ROOT / 'data/recommendations.json').read_text(encoding='utf-8'))
     issue = next(i for i in data['issues'] if i['date'] == sys.argv[1])
     out = ROOT / issue['poster']
     out.parent.mkdir(parents=True, exist_ok=True)
-    render(issue).save(out, quality=94, optimize=True, subsampling=0)
+    render(issue).save(out, quality=95, optimize=True, subsampling=0)
     print(out)

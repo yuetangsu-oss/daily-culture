@@ -20,10 +20,10 @@
 
 ## 封面和分享海报
 
-每期 items 的三件作品各含 cover、coverAlt、coverCredit（封面图片及来源说明）。海报与网站共用 cover 横图，旧版 posterCover 纵图仅作存档。网站使用 960×540 的 16:9 横向封面，展示作品元数据、完整推荐理由和操作，不额外显示生成图说明；封面来源信息保留在数据记录中。
+每期 items 的三件作品各含 cover、coverAlt、coverCredit（封面图片及来源说明）。海报与网站共用 cover 横图，旧版 posterCover 纵图仅作存档。网站使用 16:9 彩色 横向封面，展示作品元数据、完整推荐理由和操作，不额外显示生成图说明；封面来源信息保留在数据记录中。
 原创主题插画应明确标明非官方封面，不冒充官方海报、图书封面或唱片封面。
 期次的 poster 字段指向同一期竖版 JPEG 分享海报，网页提供查看和保存。
-命名：assets/covers/YYYY-MM-DD/film.jpg、book.jpg、song.jpg；assets/posters/YYYY-MM-DD.jpg。
+命名：assets/covers/YYYY-MM-DD/film-color.jpg、book-color.jpg、song-color.jpg；assets/posters/YYYY-MM-DD-color.jpg。
 正式分享海报采用[宽幅摄影版](assets/posters/README.md)。各期沿用同一模板，在仓库根目录运行 `python3 scripts/make_poster.py YYYY-MM-DD`，用当期日期替换占位符。海报采用独立的两行短评 `posterNote`，网站保留每日主题和完整推荐理由。
 
 ## 设计档案
@@ -32,6 +32,6 @@
 
 ## 每日杂志页面
 
-刊名「人间拾光」，网站封面采用 `assets/brand/gathering-light.jpg` 的原创朦胧光束主题黑白摄影式影像；封面文字以 HTML 排版。其余杂志内页、搜索和体验标记保持原有结构。
+刊名「人间拾光」，网站封面采用 `assets/brand/gathering-light-color.jpg` 的原创朦胧光束主题彩色摄影式影像；封面文字以 HTML 排版。其余杂志内页、搜索和体验标记保持原有结构。
 
-首页使用独立的 journal.css 与 app.js，版式为杂志内页：水平影像与正文交替排布，往期、搜索、筛选收起至“查找作品与往期”，不以统计仪表盘为主视觉。使用与设计档案 001 同质感的原创黑白摄影式主题影像，直接生成黑白胶片质感，不用彩色插画滤镜。设计档案 style.css、design/ 页面及九张范例保持独立；分享海报沿用首页的黑白摄影与暖白纸张风格。
+首页使用独立的 journal.css 与 app.js，版式为杂志内页：水平影像与正文交替排布，从“往日篇章”展开搜索和筛选。作品横图采用自然彩色胶片风格，标题用深墨绿，期号和类别用陶土棕。设计档案 style.css、design/ 页面及九张范例保持独立；分享海报沿用首页的彩色摄影与暖白纸张风格。

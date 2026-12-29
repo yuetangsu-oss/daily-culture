@@ -12,7 +12,7 @@ SCALE = 2
 WIDTH, MARGIN, HEADER, ROW = 1080, 80, 426, 770
 RIGHT = WIDTH - MARGIN
 TEXT_WIDTH = RIGHT - MARGIN
-PAPER, INK, MUTED, WHITE = '#f7f6f2', '#20201e', '#504f4b', '#fbf8ee'
+PAPER, INK, MUTED, WHITE = '#f7f6f2', '#1d352e', '#615747', '#fbf8ee'
 LABELS = {'film': '电影', 'book': '书籍', 'song': '音乐'}
 NOTO = Path('/usr/share/fonts/opentype/noto')
 MAC = Path('/System/Library/Fonts')
@@ -128,10 +128,20 @@ def render(issue):
         photo.paste('#10100f', (0, 0, *photo.size), ramp.resize(photo.size))
         poster.paste(photo, (MARGIN * SCALE, y * SCALE))
         text(x, y+78, label, 36, 'serif', WHITE, 5, align)
-        text(x, y+159, item['title'], 75, 'serif', WHITE, 3, align, limit=720, minimum=40)
+        # Keep long captions clear of subjects close to the center of a photo.
+        caption_width = item.get('posterTextWidth', 800)
+        title = item['title']
+        split = item.get('posterTitleBreak')
+        if split:
+            for j, part in enumerate((title[:split], title[split:])):
+                text(x, y+133+j*67, part, 54, 'serif', WHITE, 3, align,
+                     limit=caption_width, minimum=40)
+        else:
+            text(x, y+159, title, 75, 'serif', WHITE, 3, align,
+                 limit=min(caption_width, 720), minimum=40)
         original = item.get('original') or ''
         text(x, y+279, original, 44, 'italic' if original.isascii() else 'serif',
-             WHITE, align=align, limit=800)
+             WHITE, align=align, limit=caption_width, minimum=26)
         text(MARGIN, y+462, item['creator'], 35, color=MUTED, limit=760)
         text(RIGHT, y+462, str(item.get('year') or ''), 35, color=MUTED, align='r', limit=140)
         for j, line in enumerate(note_lines(item)):

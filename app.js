@@ -43,7 +43,7 @@ function render(){
   const number=make("span","issue-number","第 "+String(issue.number).padStart(3,"0")+" 期");const date=make("time","issue-date",dateLabel(issue.date));date.dateTime=issue.date;
   line.append(number,date);block.append(line,make("h2","",issue.theme));head.append(block);
   const posterPath=safeAsset(issue.poster);
-  if(posterPath){const actions=make("div","poster-actions"),view=make("a","poster-button","本期海报"),save=make("a","poster-button poster-download","保存图片");view.href=posterPath+"?v=panorama-1";view.target="_blank";view.rel="noopener";save.href=view.href;save.download="人间拾光-"+issue.date+".jpg";actions.append(view,save);head.append(actions);}
+  if(posterPath){const actions=make("div","poster-actions"),view=make("a","poster-button","本期海报"),save=make("a","poster-button poster-download","保存图片");view.href=posterPath+"?v=color-1";view.target="_blank";view.rel="noopener";save.href=view.href;save.download="人间拾光-"+issue.date+".jpg";actions.append(view,save);head.append(actions);}
   const articles=make("div","cards");for(const item of items)articles.append(card(issue,item));section.append(head,articles);dom.issues.append(section);
  }
  dom.results.textContent="共 "+issueCount+" 期，"+count+" 件作品";
@@ -61,7 +61,7 @@ function validate(data){
 }
 async function initialize(){
  dom.results.textContent="正在读取档案…";dom.issues.setAttribute("aria-busy","true");
- try{const res=await fetch("./data/recommendations.json",{cache:"no-cache"});if(!res.ok)throw Error("无法载入档案");allIssues=validate(await res.json());render();}
+ try{const res=await fetch("./data/recommendations.json?v=color-1",{cache:"no-cache"});if(!res.ok)throw Error("无法载入档案");allIssues=validate(await res.json());render();}
  catch{dom.issues.replaceChildren();dom.issues.setAttribute("aria-busy","false");dom.results.textContent="档案暂时无法读取";const empty=make("div","empty");empty.append(make("strong","","加载失败"),make("span","","请检查网络连接后重试。"));const retry=make("button","error-button","重新加载");retry.addEventListener("click",initialize);empty.append(retry);dom.issues.append(empty);}
 }
 for(const b of dom.filters)b.addEventListener("click",()=>{setFilter(b.dataset.filter);render();});

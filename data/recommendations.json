@@ -15,9 +15,9 @@
           "reason": "一个东京公厕清洁工，每天听磁带、读书、拍摄树影，在看似重复的生活中拥有丰富的内心世界。如果不以收入和地位衡量人生，什么样的生活才算成功？",
           "source": "https://www.criterion.com/films/34274-perfect-days",
           "sourceLabel": "电影介绍",
-          "cover": "assets/covers/2026-12-28/film.jpg",
+          "cover": "assets/covers/2026-12-28/film-color.jpg",
           "coverAlt": "东京街道上，清洁工提着水桶与扫帚走过树影。",
-          "coverCredit": "原创黑白影像习作，非实拍或官方封面",
+          "coverCredit": "原创黑白影像经 AI 上色，非实拍或官方封面",
           "posterNote": "东京公厕清洁工在日复一日中\n找到平静与美好。人生的丰盛，\n不一定来自收入与地位。",
           "posterCover": "assets/covers/2026-12-28/film-poster.jpg"
         },
@@ -31,9 +31,9 @@
           "reason": "一个年轻人经历苦修、爱情、财富与失去，最终寻找属于自己的智慧。人需要通过亲身经历，而不是仅仅听从别人的教诲，才能真正理解人生。",
           "source": "https://www.penguinrandomhouse.com/books/598606/siddhartha-by-hermann-hesse/",
           "sourceLabel": "书籍介绍",
-          "cover": "assets/covers/2026-12-28/book.jpg",
+          "cover": "assets/covers/2026-12-28/book-color.jpg",
           "coverAlt": "河岸石阶上，一位旅人静坐望向薄雾中的河面。",
-          "coverCredit": "原创黑白影像习作，非实拍或官方封面",
+          "coverCredit": "原创黑白影像经 AI 上色，非实拍或官方封面",
           "posterNote": "经历苦修、爱、财富与失去之后，\n才明白智慧无法仅靠教诲获得，\n必须亲身走过。",
           "posterCover": "assets/covers/2026-12-28/book-poster.jpg"
         },
@@ -47,14 +47,14 @@
           "reason": "朴素的民谣里既有对生命的感激，也有难以言说的哀伤。它让人感受到，珍惜生活并不意味着生活中没有痛苦。",
           "source": "https://www.memoriachilena.gob.cl/602/w3-article-98201.html",
           "sourceLabel": "创作背景",
-          "cover": "assets/covers/2026-12-28/song.jpg",
+          "cover": "assets/covers/2026-12-28/song-color.jpg",
           "coverAlt": "窗边木椅上倚着一把民谣吉他，远处是安第斯山脉。",
-          "coverCredit": "原创黑白影像习作，非实拍或官方封面",
+          "coverCredit": "原创黑白影像经 AI 上色，非实拍或官方封面",
           "posterNote": "智利民谣中既有感激也有哀伤。\n珍惜生命，从来不意味着\n生活中没有痛苦。",
           "posterCover": "assets/covers/2026-12-28/song-poster.jpg"
         }
       ],
-      "poster": "assets/posters/2026-12-28.jpg"
+      "poster": "assets/posters/2026-12-28-color.jpg"
     },
     {
       "date": "2026-12-29",
@@ -73,8 +73,10 @@
           "sourceLabel": "电影介绍",
           "coverAlt": "伊朗乡村的土墙之间，一个拿着作业本的男孩独自沿着小路前行。",
           "posterNote": "男孩为还回作业本跑遍邻村。\n善意，是愿意为另一个人多走一段路。",
-          "cover": "assets/covers/2026-12-29/film.jpg",
-          "coverCredit": "原创黑白影像习作，非实拍或官方封面"
+          "cover": "assets/covers/2026-12-29/film-color.jpg",
+          "posterTextWidth": 345,
+          "posterTitleBreak": 3,
+          "coverCredit": "原创黑白影像经 AI 上色，非实拍或官方封面"
         },
         {
           "type": "book",
@@ -88,8 +90,9 @@
           "sourceLabel": "书籍介绍",
           "coverAlt": "英式庄园的安静长廊里，一位深色正装的管家站在窗边，地板上落着光。",
           "posterNote": "老管家回望忠诚服侍的一生。\n尽职不等于正义，真正的尊严需要独立判断。",
-          "cover": "assets/covers/2026-12-29/book.jpg",
-          "coverCredit": "原创黑白影像习作，非实拍或官方封面"
+          "cover": "assets/covers/2026-12-29/book-color.jpg",
+          "posterTextWidth": 320,
+          "coverCredit": "原创黑白影像经 AI 上色，非实拍或官方封面"
         },
         {
           "type": "song",
@@ -103,11 +106,12 @@
           "sourceLabel": "创作背景",
           "coverAlt": "幽暗的旧录音室里，一束柔光照亮复古立式麦克风和旁边的木椅。",
           "posterNote": "歌声里有歧视带来的伤痛，也有不灭的希望。\n即使受挫，仍相信改变。",
-          "cover": "assets/covers/2026-12-29/song.jpg",
-          "coverCredit": "原创黑白影像习作，非实拍或官方封面"
+          "cover": "assets/covers/2026-12-29/song-color.jpg",
+          "posterTextWidth": 390,
+          "coverCredit": "原创黑白影像经 AI 上色，非实拍或官方封面"
         }
       ],
-      "poster": "assets/posters/2026-12-29.jpg"
+      "poster": "assets/posters/2026-12-29-color.jpg"
     }
   ]
 }

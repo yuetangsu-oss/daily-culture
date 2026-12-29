@@ -15,3 +15,11 @@
 .poster-button{display:inline-flex;align-items:center;justify-content:center;padding:6px 12px;border:1px solid #a8b5a0;border-radius:5px;color:#365c4f;font-weight:600;font-size:14px;white-space:nowrap}
 .poster-button:hover{background:#e3e9de}.poster-download{background:var(--green);color:#fff;border-color:var(--green)}.poster-download:hover{background:#31564c}
 @media(max-width:650px){.work-cover img{height:240px}.work-cover{padding:14px 15px 9px}.poster-actions{margin-left:0;flex:0 0 100%;padding-left:0}.poster-button{padding:7px 12px}}
+
+/* Large portrait cover gallery, no synopsis under work cards. */
+.work-cover{padding:0;gap:0;border-radius:0;background:none;overflow:hidden;display:block}
+.card[data-type=book] .work-cover,.card[data-type=song] .work-cover{background:none}
+.work-cover img{width:100%;height:auto;max-width:100%;aspect-ratio:1/2;object-fit:cover;border-radius:0;box-shadow:none;display:block}
+.card-body{padding:18px 22px 16px}
+.card .metadata{margin:10px 0 20px}
+@media(max-width:650px){.work-cover{padding:0}.work-cover img{width:100%;height:auto}.card-body{padding:16px 19px}}

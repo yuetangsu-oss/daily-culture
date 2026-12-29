@@ -43,7 +43,7 @@ function render(){
   const number=make("span","issue-number","第 "+String(issue.number).padStart(3,"0")+" 期");const date=make("time","issue-date",dateLabel(issue.date));date.dateTime=issue.date;
   line.append(number,date);block.append(line,make("h2","",issue.theme));head.append(block);
   const posterPath=safeAsset(issue.poster);
-  if(posterPath){const actions=make("div","poster-actions"),view=make("a","poster-button","本期海报"),save=make("a","poster-button poster-download","保存图片");view.href=posterPath;view.target="_blank";view.rel="noopener";save.href=posterPath;save.download="每日精神旅行-"+issue.date+".jpg";actions.append(view,save);head.append(actions);}
+  if(posterPath){const actions=make("div","poster-actions"),view=make("a","poster-button","本期海报"),save=make("a","poster-button poster-download","保存图片");view.href=posterPath+"?v=journal-1";view.target="_blank";view.rel="noopener";save.href=view.href;save.download="人间拾光-"+issue.date+".jpg";actions.append(view,save);head.append(actions);}
   const articles=make("div","cards");for(const item of items)articles.append(card(issue,item));section.append(head,articles);dom.issues.append(section);
  }
  dom.results.textContent="共 "+issueCount+" 期，"+count+" 件作品";

@@ -3,28 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f8f7f3">
+<meta name="theme-color" content="#f7f6f2">
 <meta name="description" content="每天一部电影、一本书、一首歌，循着故事认识更辽阔的世界。">
-<title>每日精神旅行 · Culture Compass</title>
-<link rel="stylesheet" href="./style.css">
+<title>每日精神旅行 | Culture Compass</title>
+<link rel="stylesheet" href="./journal.css">
 <script src="./app.js" defer></script>
 </head>
 <body>
-<header class="site-header">
- <a class="brand" href="./"><span>CULTURE<br>COMPASS<span class="brand-dot">.</span></span><small>每日精神旅行</small></a>
- <nav class="site-nav" aria-label="网站导航"><a class="nav-active" href="#archive">作品档案</a><a href="./design/">设计档案</a></nav>
-</header>
-<main>
- <section class="hero" aria-labelledby="hero-heading">
-  <div class="hero-copy"><p class="eyebrow">A DAILY CULTURE JOURNAL</p><h1 id="hero-heading">每日精神旅行<span class="period">。</span></h1><p class="hero-english">Films, books &amp; music.</p></div>
-  <div class="hero-aside"><p>世界很大，每天认识一点。<br>每天一部电影、一本书、一首歌，<br>循着不同的故事，体验未曾经历的人生。</p><a class="hero-action" href="#archive">阅读今日档案 <span aria-hidden="true">↓</span></a></div>
- </section>
- <section class="archive" id="archive" aria-labelledby="archive-heading">
-  <div class="section-title"><div><p class="eyebrow">THE JOURNAL</p><h2 id="archive-heading">作品档案</h2></div><div class="stats" aria-label="档案统计"><div><strong id="issue-total">—</strong><span>期推荐</span></div><div><strong id="work-total">—</strong><span>件作品</span></div><div><strong id="done-total">—</strong><span>已体验</span></div></div></div>
-  <div class="toolbar"><div class="filters" role="group" aria-label="按类别筛选"><button type="button" class="filter active" data-filter="all" aria-pressed="true">全部</button><button type="button" class="filter" data-filter="film" aria-pressed="false">电影</button><button type="button" class="filter" data-filter="book" aria-pressed="false">书籍</button><button type="button" class="filter" data-filter="song" aria-pressed="false">音乐</button></div><label class="search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><input id="search-input" type="search" placeholder="搜索作品、作者或主题" aria-label="搜索作品、作者或主题" autocomplete="off"></label></div>
-  <div class="archive-note"><span id="results-label" aria-live="polite">正在读取档案…</span><label class="undone"><input type="checkbox" id="undone-only">只看未体验</label></div>
-  <div id="issues" aria-busy="true"></div><noscript>请启用 JavaScript 以浏览推荐档案。</noscript>
- </section>
+<header class="journal-header"><a class="wordmark" href="./">Culture Compass</a><nav aria-label="网站导航"><a href="#archive-tools" id="archive-link">往期与查找</a><a href="./design/">设计档案</a></nav></header>
+<main class="journal">
+ <header class="masthead"><h1>每日精神旅行</h1><p>在电影、书与音乐之间，认识更辽阔的世界。</p></header>
+ <details id="archive-tools" class="archive-tools"><summary>查找作品与往期</summary>
+  <div class="tool-content">
+  <label class="search"><span>搜索作品</span><input id="search-input" type="search" placeholder="作品名、作者、主题或日期" aria-label="搜索作品、作者或主题" autocomplete="off"></label>
+  <div class="filter-row"><div class="filters" role="group" aria-label="按类别筛选"><button type="button" class="filter active" data-filter="all" aria-pressed="true">全部</button><button type="button" class="filter" data-filter="film" aria-pressed="false">电影</button><button type="button" class="filter" data-filter="book" aria-pressed="false">书籍</button><button type="button" class="filter" data-filter="song" aria-pressed="false">音乐</button></div><label class="undone"><input type="checkbox" id="undone-only">只看未体验</label></div>
+  <p id="results-label" aria-live="polite">正在读取档案…</p><nav class="archive-jump" id="archive-jump" aria-label="往期索引"></nav>
+  </div>
+ </details>
+ <section class="archive" id="archive" aria-label="每日作品"><div id="issues" aria-busy="true"></div><noscript>请启用 JavaScript 以浏览推荐档案。</noscript></section>
 </main>
-<footer><span>CULTURE COMPASS / 每日精神旅行</span><span>体验进度仅保存在当前浏览器。</span></footer>
+<footer class="journal-footer"><span>每日精神旅行</span><a href="./design/">设计档案</a><span>体验进度仅保存在当前浏览器</span></footer>
 </body></html>

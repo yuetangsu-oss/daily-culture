@@ -55,6 +55,59 @@
         }
       ],
       "poster": "assets/posters/2026-12-28.jpg"
+    },
+    {
+      "date": "2026-12-29",
+      "number": 2,
+      "theme": "当善意需要勇气",
+      "items": [
+        {
+          "type": "film",
+          "title": "何处是我朋友的家？",
+          "original": "Khane-ye doust kodjast?",
+          "creator": "阿巴斯·基亚罗斯塔米",
+          "year": 1987,
+          "region": "伊朗",
+          "reason": "伊朗乡村，一个八岁男孩为了归还误拿的作业本，独自跑遍邻村。成年人眼中微不足道的小事，对他却是一份不能推卸的责任。电影让我们重新看见：善意并不是一句漂亮的话，而是愿意为另一个人多走一段路。",
+          "source": "https://www.janusfilms.com/films/1917",
+          "sourceLabel": "电影介绍",
+          "coverAlt": "伊朗乡村的土墙之间，一个拿着作业本的男孩独自沿着小路前行。",
+          "posterNote": "男孩为还回作业本跑遍邻村。\n善意，是愿意为另一个人\n多走一段路。",
+          "cover": "assets/covers/2026-12-29/film.jpg",
+          "coverCredit": "原创黑白影像习作，非实拍或官方封面"
+        },
+        {
+          "type": "book",
+          "title": "长日将尽",
+          "original": "The Remains of the Day",
+          "creator": "石黑一雄",
+          "year": 1989,
+          "region": "英国",
+          "reason": "一位英国老管家回望自己忠诚服侍主人的一生，逐渐发现引以为傲的职业尊严背后，藏着错失的爱与道德上的遗憾。石黑一雄的克制尤其动人：尽职不等于正义，有时真正的尊严来自独立判断，以及敢于面对自己的选择。",
+          "source": "https://thebookerprizes.com/the-booker-library/books/the-remains-of-the-day",
+          "sourceLabel": "书籍介绍",
+          "coverAlt": "英式庄园的安静长廊里，一位深色正装的管家站在窗边，地板上落着光。",
+          "posterNote": "老管家回望忠诚服侍的一生。\n尽职不等于正义，\n真正的尊严需要独立判断。",
+          "cover": "assets/covers/2026-12-29/book.jpg",
+          "coverCredit": "原创黑白影像习作，非实拍或官方封面"
+        },
+        {
+          "type": "song",
+          "title": "改变终将到来",
+          "original": "A Change Is Gonna Come",
+          "creator": "Sam Cooke（原唱）",
+          "year": 1964,
+          "region": "美国",
+          "reason": "美国灵魂乐歌手萨姆·库克将自己身处种族歧视年代的痛苦与希望唱进了这首歌，后来它成为民权运动的代表性歌曲。最打动人的不是昂扬的口号，而是饱经挫折之后仍然相信改变可能发生的那份尊严。",
+          "source": "https://blogs.loc.gov/now-see-hear/2021/02/on-the-recording-registry-a-change-is-gonna-come-1964/",
+          "sourceLabel": "创作背景",
+          "coverAlt": "幽暗的旧录音室里，一束柔光照亮复古立式麦克风和旁边的木椅。",
+          "posterNote": "歌声有歧视带来的伤痛，\n也有不灭的希望。\n即使受挫，仍相信改变。",
+          "cover": "assets/covers/2026-12-29/song.jpg",
+          "coverCredit": "原创黑白影像习作，非实拍或官方封面"
+        }
+      ],
+      "poster": "assets/posters/2026-12-29.jpg"
     }
   ]
 }

@@ -29,8 +29,8 @@ function card(issue,item){
   icon.setAttribute("viewBox","0 0 42 42");icon.setAttribute("fill","none");icon.setAttribute("stroke","currentColor");icon.setAttribute("stroke-width","1.7");icon.setAttribute("stroke-linecap","round");icon.setAttribute("stroke-linejoin","round");icon.setAttribute("aria-hidden","true");icon.innerHTML=types[item.type].icon;banner.append(icon);
   const coverPath=safeAsset(item.cover);
   const body=make("div","card-body");
-  if(coverPath){const cover=make("figure","work-cover");const img=make("img");img.src=coverPath;img.alt=item.coverAlt||item.title+" 封面";img.loading="lazy";img.decoding="async";img.width=480;img.height=960;if(item.coverCredit)img.title=item.coverCredit;cover.append(img);card.append(banner,cover);}
-  body.append(make("h4","","《"+item.title+"》"),make("div","original",item.original||""),make("p","metadata",[item.creator,item.year,item.region].filter(Boolean).join(" · ")));
+  if(coverPath){const cover=make("figure","work-cover");const img=make("img");img.src=coverPath;img.alt=item.coverAlt||item.title+" 封面";img.loading="lazy";img.decoding="async";img.width=480;img.height=960;cover.append(img);card.append(banner,cover);}
+  body.append(make("h4","","《"+item.title+"》"),make("div","original",item.original||""),make("p","metadata",[item.creator,item.year,item.region].filter(Boolean).join(" · ")),make("p","card-reason",item.reason));
   const footer=make("div","card-footer");
   const url=safeSource(item.source);
   if(url){const link=make("a","source",item.sourceLabel||"作品介绍");link.href=url;link.target="_blank";link.rel="noopener noreferrer";footer.append(link);}

@@ -20,7 +20,7 @@
 
 ## 封面和分享海报
 
-每期 items 的三件作品各含 cover、coverAlt、coverCredit（封面图片及来源说明）。网站使用 480×960 的完整长幅封面，仅展示作品元数据和操作，不展示推荐说明；理由仍留在数据与海报中。
+每期 items 的三件作品各含 cover、coverAlt、coverCredit（封面图片及来源说明）。网站使用 480×960 的完整长幅封面，展示作品元数据、完整推荐理由和操作，不额外显示生成图说明；封面来源信息保留在数据记录中。
 原创主题插画应明确标明非官方封面，不冒充官方海报、图书封面或唱片封面。
 期次的 poster 字段指向同一期竖版 JPEG 分享海报，网页提供查看和保存。
 命名：assets/covers/YYYY-MM-DD/film.jpg、book.jpg、song.jpg；assets/posters/YYYY-MM-DD.jpg。

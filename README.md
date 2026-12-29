@@ -20,9 +20,13 @@
 
 ## 封面和分享海报
 
-每期 items 的三件作品各含 cover、coverAlt、coverCredit（封面图片及来源说明）。网站使用 480×960 的完整长幅封面，展示作品元数据、完整推荐理由和操作，不额外显示生成图说明；封面来源信息保留在数据记录中。
+每期 items 的三件作品各含 cover、coverAlt、coverCredit（封面图片及来源说明）。可选 posterCover 为海报专用纵幅封面；不填写则海报从横幅封面中心裁切。网站使用 960×540 的 16:9 横向封面，展示作品元数据、完整推荐理由和操作，不额外显示生成图说明；封面来源信息保留在数据记录中。
 原创主题插画应明确标明非官方封面，不冒充官方海报、图书封面或唱片封面。
 期次的 poster 字段指向同一期竖版 JPEG 分享海报，网页提供查看和保存。
 命名：assets/covers/YYYY-MM-DD/film.jpg、book.jpg、song.jpg；assets/posters/YYYY-MM-DD.jpg。
 可用 scripts/make_poster.py YYYY-MM-DD 渲染统一版式（依赖 Python Pillow、Noto Sans/Serif CJK 字体，可用环境变量 CJK_SANS、CJK_BOLD、CJK_SERIF 指定字体路径）。
 
+
+## 设计档案
+
+首次风格范例：黑白电影画册（design/index.html），含 9 张示例与可复用视觉规范 design/README.md。设计示例不进入每日推荐数据。

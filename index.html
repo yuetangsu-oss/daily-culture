@@ -1,81 +1,30 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#1c3834">
-  <meta name="description" content="每天一部电影、一本书、一首歌，循着不同的故事去认识更辽阔的世界。">
-  <title>每日精神旅行 · 电影、书与音乐</title>
-  <link rel="stylesheet" href="./style.css">
-  <script src="./app.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f7f3">
+<meta name="description" content="每天一部电影、一本书、一首歌，循着故事认识更辽阔的世界。">
+<title>每日精神旅行 · Culture Compass</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./app.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="./" aria-label="每日精神旅行首页"><span class="brand-mark" aria-hidden="true">✳</span><span>每日精神旅行<small>CULTURE COMPASS</small></span></a>
-    <a class="archive-link" href="#archive">浏览档案 <span aria-hidden="true">↘</span></a>
-  </header>
-  <main>
-    <section class="hero" aria-labelledby="hero-heading">
-      <div class="hero-copy">
-        <p class="eyebrow">影像 / 阅读 / 聆听</p>
-        <h1 id="hero-heading">世界很大，<br>每天认识一点。</h1>
-        <p>每天一部电影、一本书、一首歌。<br class="desktop-break">循着不同的故事，体验未曾经历的人生。</p>
-        <a class="hero-action" href="#archive">开始今天的旅行</a>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <svg viewBox="0 0 480 350" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="260" cy="174" r="156" fill="none" stroke="#54756A" stroke-width="1"/>
-          <circle cx="260" cy="174" r="123" fill="none" stroke="#54756A" stroke-width="1"/>
-          <circle cx="260" cy="174" r="85" fill="none" stroke="#54756A" stroke-width="1"/>
-          <path d="M104 174h312M260 18v312M150 64l220 220M150 284L370 64" stroke="#54756A" fill="none" stroke-width="1"/>
-          <circle cx="260" cy="174" r="107" fill="#dca968"/>
-          <path d="M260 67a107 107 0 0 1 0 214Z" fill="#edc890"/>
-          <path d="M151 173c23-32 46-37 71-19s49 4 65-21c22-34 51-43 76-25v65Z" fill="#a95a41"/>
-          <path d="M153 174c38-48 79-55 109-16 27 35 50 30 104 4v20c-1 55-47 99-106 99s-107-47-107-107Z" fill="#28554b"/>
-          <path d="M164 211c49-39 76-35 110-11 28 19 51 18 78 2" fill="none" stroke="#e2b374" stroke-width="1.5"/>
-          <path d="M180 244c38-30 74-36 105-15 24 16 39 10 51 4" fill="none" stroke="#e2b374" stroke-width="1.5"/>
-          <g transform="translate(70 64) rotate(-8 62 51)">
-            <rect width="124" height="102" rx="5" fill="#f0e7d4"/>
-            <rect x="9" y="8" width="106" height="74" rx="2" fill="#4b6b60"/>
-            <path d="M9 70 44 35l25 26 19-18 27 26v13H9" fill="#b8c1a2"/>
-            <circle cx="85" cy="28" r="11" fill="#dbb179"/>
-            <path d="M14 92h22M44 92h25" stroke="#b7a68a" stroke-width="2"/>
-          </g>
-          <g transform="translate(300 169) rotate(12 65 65)">
-            <circle cx="65" cy="65" r="65" fill="#142823" stroke="#789083"/>
-            <circle cx="65" cy="65" r="55" fill="none" stroke="#496459"/>
-            <circle cx="65" cy="65" r="48" fill="none" stroke="#496459"/>
-            <circle cx="65" cy="65" r="40" fill="none" stroke="#496459"/>
-            <circle cx="65" cy="65" r="24" fill="#c9825f"/>
-            <circle cx="65" cy="65" r="5" fill="#e8d6b9"/>
-          </g>
-          <g transform="translate(113 217) rotate(-9 96 40)">
-            <path d="M0 5 Q48 -10 92 11 Q139 -10 190 5 L190 87 Q140 72 92 92 Q44 73 0 87Z" fill="#e9ddc1" stroke="#8f846e" stroke-width="1"/>
-            <path d="M92 11v81" stroke="#a69a7c" stroke-width="1.5"/>
-            <path d="M12 21q37-8 67 5M12 34q37-8 67 5M12 47q37-8 67 5M12 60q37-8 67 5M104 26q37-13 72-5M104 39q37-13 72-5M104 52q37-13 72-5M104 65q37-13 72-5" fill="none" stroke="#b9aa8d" stroke-width="1.8"/>
-          </g>
-        </svg>
-      </div>
-    </section>
-    <section class="archive" id="archive" aria-labelledby="archive-heading">
-      <div class="section-title">
-        <div><p class="eyebrow">THE JOURNAL</p><h2 id="archive-heading">旅行档案</h2></div>
-        <div class="stats" aria-label="档案统计"><div><strong id="issue-total">—</strong><span>期推荐</span></div><div><strong id="work-total">—</strong><span>件作品</span></div><div><strong id="done-total">—</strong><span>已体验</span></div></div>
-      </div>
-      <div class="toolbar">
-        <div class="filters" role="group" aria-label="按类别筛选">
-          <button type="button" class="filter active" data-filter="all" aria-pressed="true">全部</button>
-          <button type="button" class="filter" data-filter="film" aria-pressed="false">电影</button>
-          <button type="button" class="filter" data-filter="book" aria-pressed="false">书籍</button>
-          <button type="button" class="filter" data-filter="song" aria-pressed="false">音乐</button>
-        </div>
-        <label class="search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><input id="search-input" type="search" placeholder="搜索作品、作者或主题" aria-label="搜索作品、作者或主题" autocomplete="off"></label>
-      </div>
-      <div class="archive-note"><span id="results-label" aria-live="polite">正在读取档案…</span><label class="undone"><input type="checkbox" id="undone-only"> 只看未体验</label></div>
-      <div id="issues" aria-busy="true"></div>
-      <noscript>请启用 JavaScript 以浏览推荐档案。</noscript>
-    </section>
-  </main>
-  <footer><span>每日精神旅行</span><span>体验进度仅保存在当前浏览器。</span></footer>
-</body>
-</html>
+<header class="site-header">
+ <a class="brand" href="./"><span>CULTURE<br>COMPASS<span class="brand-dot">.</span></span><small>每日精神旅行</small></a>
+ <nav class="site-nav" aria-label="网站导航"><a class="nav-active" href="#archive">作品档案</a><a href="./design/">设计档案</a></nav>
+</header>
+<main>
+ <section class="hero" aria-labelledby="hero-heading">
+  <div class="hero-copy"><p class="eyebrow">A DAILY CULTURE JOURNAL</p><h1 id="hero-heading">每日精神旅行<span class="period">。</span></h1><p class="hero-english">Films, books &amp; music.</p></div>
+  <div class="hero-aside"><p>世界很大，每天认识一点。<br>每天一部电影、一本书、一首歌，<br>循着不同的故事，体验未曾经历的人生。</p><a class="hero-action" href="#archive">阅读今日档案 <span aria-hidden="true">↓</span></a></div>
+ </section>
+ <section class="archive" id="archive" aria-labelledby="archive-heading">
+  <div class="section-title"><div><p class="eyebrow">THE JOURNAL</p><h2 id="archive-heading">作品档案</h2></div><div class="stats" aria-label="档案统计"><div><strong id="issue-total">—</strong><span>期推荐</span></div><div><strong id="work-total">—</strong><span>件作品</span></div><div><strong id="done-total">—</strong><span>已体验</span></div></div></div>
+  <div class="toolbar"><div class="filters" role="group" aria-label="按类别筛选"><button type="button" class="filter active" data-filter="all" aria-pressed="true">全部</button><button type="button" class="filter" data-filter="film" aria-pressed="false">电影</button><button type="button" class="filter" data-filter="book" aria-pressed="false">书籍</button><button type="button" class="filter" data-filter="song" aria-pressed="false">音乐</button></div><label class="search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><input id="search-input" type="search" placeholder="搜索作品、作者或主题" aria-label="搜索作品、作者或主题" autocomplete="off"></label></div>
+  <div class="archive-note"><span id="results-label" aria-live="polite">正在读取档案…</span><label class="undone"><input type="checkbox" id="undone-only">只看未体验</label></div>
+  <div id="issues" aria-busy="true"></div><noscript>请启用 JavaScript 以浏览推荐档案。</noscript>
+ </section>
+</main>
+<footer><span>CULTURE COMPASS / 每日精神旅行</span><span>体验进度仅保存在当前浏览器。</span></footer>
+</body></html>

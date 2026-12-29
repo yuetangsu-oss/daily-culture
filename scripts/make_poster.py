@@ -63,7 +63,7 @@ for index,item in enumerate(issue['items']):
     top=414+index*350
     label,accent=labels[item['type']]
     d.rounded_rectangle((54,top,1026,top+327),radius=15,fill='#fffdfa',outline='#dcd8cc',width=2)
-    rounded_photo(root/item['cover'],(72,top+15),(205,297),12)
+    rounded_photo(root/(item.get('posterCover') or item['cover']),(72,top+15),(205,297),12)
     x=307
     d.rounded_rectangle((x,top+17,x+80,top+54),radius=5,fill=accent)
     text(x+40,top+24,label,22,'#ffffff','bold','mt')

@@ -17,3 +17,11 @@
 唯一的推荐档案是 `data/recommendations.json`。在 `issues` 数组中新增一个当天的期次，包含 ISO 日期、递增的期号、主题，以及 film/book/song 各一个。保留旧期次，日期不可重复。每项包括中文/原文名称、作者或导演/演唱者、年份/地区（已核实则填写）、推荐理由和可靠的作品介绍链接。页面自动按日期倒序显示。
 
 仅公开作品与推荐材料，不放私人对话、邮箱或使用记录。体验标记保存在当前浏览器的 localStorage，并不会上传或跨设备同步。
+
+## 封面和分享海报
+
+每期 items 的三件作品各含 cover、coverAlt、coverCredit（封面图片及来源说明）。
+原创主题插画应明确标明非官方封面，不冒充官方海报、图书封面或唱片封面。
+期次的 poster 字段指向同一期竖版 JPEG 分享海报，网页提供查看和保存。
+命名：assets/covers/YYYY-MM-DD/film.jpg、book.jpg、song.jpg；assets/posters/YYYY-MM-DD.jpg。
+可用 scripts/make_poster.py YYYY-MM-DD 渲染统一版式（依赖 Python Pillow、Noto Sans/Serif CJK 字体，可用环境变量 CJK_SANS、CJK_BOLD、CJK_SERIF 指定字体路径）。

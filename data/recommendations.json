@@ -5,10 +5,53 @@
       "number": 1,
       "theme": "什么才是丰盛的人生？",
       "items": [
-        {"type":"film","title":"完美的日子","original":"Perfect Days","creator":"维姆·文德斯","year":2023,"region":"日本 / 德国","reason":"一个东京公厕清洁工，每天听磁带、读书、拍摄树影，在看似重复的生活中拥有丰富的内心世界。如果不以收入和地位衡量人生，什么样的生活才算成功？","source":"https://www.criterion.com/films/34274-perfect-days","sourceLabel":"电影介绍"},
-        {"type":"book","title":"悉达多","original":"Siddhartha","creator":"赫尔曼·黑塞","year":1922,"region":"德国 / 印度背景","reason":"一个年轻人经历苦修、爱情、财富与失去，最终寻找属于自己的智慧。人需要通过亲身经历，而不是仅仅听从别人的教诲，才能真正理解人生。","source":"https://www.penguinrandomhouse.com/books/598606/siddhartha-by-hermann-hesse/","sourceLabel":"书籍介绍"},
-        {"type":"song","title":"感谢生命","original":"Gracias a la vida","creator":"Violeta Parra（原唱）","year":1966,"region":"智利","reason":"朴素的民谣里既有对生命的感激，也有难以言说的哀伤。它让人感受到，珍惜生活并不意味着生活中没有痛苦。","source":"https://www.memoriachilena.gob.cl/602/w3-article-98201.html","sourceLabel":"创作背景"}
-      ]
+        {
+          "type": "film",
+          "title": "完美的日子",
+          "original": "Perfect Days",
+          "creator": "维姆·文德斯",
+          "year": 2023,
+          "region": "日本 / 德国",
+          "reason": "一个东京公厕清洁工，每天听磁带、读书、拍摄树影，在看似重复的生活中拥有丰富的内心世界。如果不以收入和地位衡量人生，什么样的生活才算成功？",
+          "source": "https://www.criterion.com/films/34274-perfect-days",
+          "sourceLabel": "电影介绍",
+          "cover": "assets/covers/2026-12-28/film.jpg",
+          "coverAlt": "东京街道洒落树影，一位行人缓步走过。",
+          "coverCredit": "原创主题插画 · 非官方封面",
+          "posterNote": "东京公厕清洁工在日复一日中找到平静与美好。人生的丰盛，不一定来自收入与地位。"
+        },
+        {
+          "type": "book",
+          "title": "悉达多",
+          "original": "Siddhartha",
+          "creator": "赫尔曼·黑塞",
+          "year": 1922,
+          "region": "德国 / 印度背景",
+          "reason": "一个年轻人经历苦修、爱情、财富与失去，最终寻找属于自己的智慧。人需要通过亲身经历，而不是仅仅听从别人的教诲，才能真正理解人生。",
+          "source": "https://www.penguinrandomhouse.com/books/598606/siddhartha-by-hermann-hesse/",
+          "sourceLabel": "书籍介绍",
+          "cover": "assets/covers/2026-12-28/book.jpg",
+          "coverAlt": "古印度的旅人静坐河畔，夕阳映照水面。",
+          "coverCredit": "原创主题插画 · 非官方封面",
+          "posterNote": "经历苦修、爱、财富与失去之后，才明白智慧无法仅靠教诲获得，必须亲身走过。"
+        },
+        {
+          "type": "song",
+          "title": "感谢生命",
+          "original": "Gracias a la vida",
+          "creator": "Violeta Parra（原唱）",
+          "year": 1966,
+          "region": "智利",
+          "reason": "朴素的民谣里既有对生命的感激，也有难以言说的哀伤。它让人感受到，珍惜生活并不意味着生活中没有痛苦。",
+          "source": "https://www.memoriachilena.gob.cl/602/w3-article-98201.html",
+          "sourceLabel": "创作背景",
+          "cover": "assets/covers/2026-12-28/song.jpg",
+          "coverAlt": "安第斯山景、野花与靠在木椅上的民谣乐器。",
+          "coverCredit": "原创主题插画 · 非官方封面",
+          "posterNote": "智利民谣中既有感激也有哀伤。珍惜生命，从来不意味着生活中没有痛苦。"
+        }
+      ],
+      "poster": "assets/posters/2026-12-28.jpg"
     }
   ]
 }

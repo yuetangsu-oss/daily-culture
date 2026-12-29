@@ -19,6 +19,7 @@ function readProgress(){
 function saveProgress(){try {localStorage.setItem(storageKey,JSON.stringify([...experienced]));} catch {/* browser may deny persistent storage */}}
 function make(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el;}
 function idFor(issue,item){return issue.date+":"+item.type;}
+function safeAsset(path){if(typeof path!=="string"||!/^assets\/(covers|posters)\/[a-zA-Z0-9_./-]+\.(jpg|jpeg|png|webp)$/i.test(path)||path.includes(".."))return null;return "./"+path;}
 function safeSource(url){try {const parsed=new URL(url);return ["http:","https:"].includes(parsed.protocol)?parsed.href:null;}catch{return null;}}
 function matches(issue,item,query){return [issue.date,issue.theme,item.title,item.original,item.creator,item.region,item.year,item.reason,types[item.type].label].join(" ").toLocaleLowerCase().includes(query);}
 function card(issue,item){
@@ -26,7 +27,9 @@ function card(issue,item){
   const banner=make("div","card-banner");banner.append(make("span","",types[item.type].label));
   const icon=document.createElementNS("http://www.w3.org/2000/svg","svg");
   icon.setAttribute("viewBox","0 0 42 42");icon.setAttribute("fill","none");icon.setAttribute("stroke","currentColor");icon.setAttribute("stroke-width","1.7");icon.setAttribute("stroke-linecap","round");icon.setAttribute("stroke-linejoin","round");icon.setAttribute("aria-hidden","true");icon.innerHTML=types[item.type].icon;banner.append(icon);
+  const coverPath=safeAsset(item.cover);
   const body=make("div","card-body");
+  if(coverPath){const cover=make("figure","work-cover");const img=make("img");img.src=coverPath;img.alt=item.coverAlt||item.title+" 封面";img.loading="lazy";img.decoding="async";img.width=480;img.height=720;cover.append(img);if(item.coverCredit)cover.append(make("figcaption","cover-credit",item.coverCredit));card.append(banner,cover);}
   body.append(make("h4","","《"+item.title+"》"),make("div","original",item.original||""),make("p","metadata",[item.creator,item.year,item.region].filter(Boolean).join(" · ")),make("p","card-reason",item.reason));
   const footer=make("div","card-footer");
   const url=safeSource(item.source);
@@ -35,7 +38,7 @@ function card(issue,item){
   const progress=make("button","progress"); progress.type="button";progress.setAttribute("aria-pressed",String(isDone));progress.setAttribute("aria-label",item.title+"："+(isDone?"已体验，取消标记":"标记为已体验"));
   progress.append(make("span","tick",isDone?"✓":""),make("span","",isDone?"已体验":"标记已体验"));
   progress.addEventListener("click",()=>{if(experienced.has(key))experienced.delete(key);else experienced.add(key);saveProgress();render();const replacement=document.querySelector('[data-progress-key="'+CSS.escape(key)+'"]');if(replacement)replacement.focus({preventScroll:true});});
-  progress.dataset.progressKey=key;footer.append(progress);body.append(footer);card.append(banner,body);return card;
+  progress.dataset.progressKey=key;footer.append(progress);body.append(footer);if(!coverPath)card.append(banner);card.append(body);return card;
 }
 function render(){
   dom.issues.replaceChildren();
@@ -51,6 +54,7 @@ function render(){
     const block=make("div");block.append(make("h3","",issue.theme));
     const date=make("time","issue-date",issue.date.replaceAll("-"," / "));date.dateTime=issue.date;block.append(date);
     head.append(make("span","issue-number","第 "+String(issue.number).padStart(3,"0")+" 期"),block);
+    const posterPath=safeAsset(issue.poster); if(posterPath){const actions=make("div","poster-actions");const view=make("a","poster-button","查看海报");view.href=posterPath;view.target="_blank";view.rel="noopener";const save=make("a","poster-button poster-download","保存图片");save.href=posterPath;save.download="每日精神旅行-"+issue.date+".jpg";actions.append(view,save);head.append(actions);}
     const cards=make("div","cards");for(const item of items)cards.append(card(issue,item));section.append(head,cards);dom.issues.append(section);
   }
   dom.results.textContent= "共 "+issueCount+" 期 · "+count+" 件作品";

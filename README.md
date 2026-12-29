@@ -22,6 +22,6 @@
 
 每期 items 的三件作品各含 cover、coverAlt、coverCredit（封面图片及来源说明）。
 原创主题插画应明确标明非官方封面，不冒充官方海报、图书封面或唱片封面。
-期次的 poster 字段指向同一期竖版 JPEG 分享海报，网页提供查看和保存。
+期次的 poster 字段指向同一期 1080×2700 长图 JPEG 分享海报（大幅封面、作品名称、创作者及期次日期，不放推荐理由），网页提供查看和保存。
 命名：assets/covers/YYYY-MM-DD/film.jpg、book.jpg、song.jpg；assets/posters/YYYY-MM-DD.jpg。
 可用 scripts/make_poster.py YYYY-MM-DD 渲染统一版式（依赖 Python Pillow、Noto Sans/Serif CJK 字体，可用环境变量 CJK_SANS、CJK_BOLD、CJK_SERIF 指定字体路径）。

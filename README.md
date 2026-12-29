@@ -1,2 +1,19 @@
-# daily-culture
-每日精神旅行：电影、书籍和音乐推荐档案
+# 每日精神旅行 · Culture Compass
+
+每天一部电影、一本书、一首歌。作品档案、搜索、分类和体验标记。
+
+## 本地预览
+
+在项目根目录运行 `python3 -m http.server 8000`，打开 http://localhost:8000/ 。
+
+## GitHub Pages
+
+创建一个 GitHub 仓库，将此目录的内容（不是外层文件夹）推送到默认分支 `main`。
+在仓库 Settings → Pages 中选择 Deploy from a branch，选中 `main` 和 `/(root)`，保存即可。
+所有资源均为相对路径，无需 Node、构建或后端。
+
+## 每日更新
+
+唯一的推荐档案是 `data/recommendations.json`。在 `issues` 数组中新增一个当天的期次，包含 ISO 日期、递增的期号、主题，以及 film/book/song 各一个。保留旧期次，日期不可重复。每项包括中文/原文名称、作者或导演/演唱者、年份/地区（已核实则填写）、推荐理由和可靠的作品介绍链接。页面自动按日期倒序显示。
+
+仅公开作品与推荐材料，不放私人对话、邮箱或使用记录。体验标记保存在当前浏览器的 localStorage，并不会上传或跨设备同步。

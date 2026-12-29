@@ -1,0 +1,14 @@
+{
+  "issues": [
+    {
+      "date": "2026-12-28",
+      "number": 1,
+      "theme": "什么才是丰盛的人生？",
+      "items": [
+        {"type":"film","title":"完美的日子","original":"Perfect Days","creator":"维姆·文德斯","year":2023,"region":"日本 / 德国","reason":"一个东京公厕清洁工，每天听磁带、读书、拍摄树影，在看似重复的生活中拥有丰富的内心世界。如果不以收入和地位衡量人生，什么样的生活才算成功？","source":"https://www.criterion.com/films/34274-perfect-days","sourceLabel":"电影介绍"},
+        {"type":"book","title":"悉达多","original":"Siddhartha","creator":"赫尔曼·黑塞","year":1922,"region":"德国 / 印度背景","reason":"一个年轻人经历苦修、爱情、财富与失去，最终寻找属于自己的智慧。人需要通过亲身经历，而不是仅仅听从别人的教诲，才能真正理解人生。","source":"https://www.penguinrandomhouse.com/books/598606/siddhartha-by-hermann-hesse/","sourceLabel":"书籍介绍"},
+        {"type":"song","title":"感谢生命","original":"Gracias a la vida","creator":"Violeta Parra（原唱）","year":1966,"region":"智利","reason":"朴素的民谣里既有对生命的感激，也有难以言说的哀伤。它让人感受到，珍惜生活并不意味着生活中没有痛苦。","source":"https://www.memoriachilena.gob.cl/602/w3-article-98201.html","sourceLabel":"创作背景"}
+      ]
+    }
+  ]
+}

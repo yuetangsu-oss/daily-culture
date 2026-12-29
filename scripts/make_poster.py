@@ -74,29 +74,29 @@ def render(issue):
             poster.paste(ImageOps.fit(src.convert('RGB'), size,
                                       Image.Resampling.LANCZOS, centering=center), (x, y))
 
-    photo('assets/brand/gathering-light.jpg', 0, 0, (WIDTH, 432), (.5, .89))
-    text(52, 36, '硅基棠', 31, 'serif', WHITE)
+    photo('assets/brand/gathering-light.jpg', 0, 0, (WIDTH, 372), (.5, .89))
+    text(52, 30, '硅基棠', 31, 'serif', WHITE)
     for i, char in enumerate('人间拾光'):
-        draw.text((64 + 116*i, 224), char, font=font('serif', 102), fill=WHITE, anchor='ls')
-    text(68, 272, '每日拾取一点人间的光亮与温情。', 29, 'serif', '#e7e2d8')
-    text(52, 473, f"第 {issue['number']:03d} 期     {issue['date'].replace('-', ' / ')}", 25, color=MUTED)
-    text(50, 520, issue['theme'], 56, 'serif', width=980)
+        draw.text((64 + 105*i, 194), char, font=font('serif', 92), fill=WHITE, anchor='ls')
+    text(68, 236, '每日拾取一点人间的光亮与温情。', 27, 'serif', '#e7e2d8')
+    text(52, 407, f"第 {issue['number']:03d} 期     {issue['date'].replace('-', ' / ')}", 25, color=MUTED)
+    text(50, 452, issue['theme'], 53, 'serif', width=980)
 
     for i, item in enumerate(issue['items']):
-        top = 618 + i * 330
+        top = 546 + i * 358
         draw.line((52, top, 1028, top), fill='#c9c7bf')
         left, x = (52, 568) if i % 2 == 0 else (548, 52)
-        photo(item['cover'], left, top + 30, (480, 270))
-        text(x, top+31, LABELS[item['type']], 24, 'serif', MUTED)
-        text(x, top+70, item['title'], 46, 'serif', width=460)
+        photo(item['cover'], left, top + 44, (480, 270))
+        text(x, top+38, LABELS[item['type']], 24, 'serif', MUTED)
+        text(x, top+77, item['title'], 46, 'serif', width=460)
         original = item.get('original', '')
-        text(x, top+126, original, 29, 'italic' if original.isascii() else 'sans', MUTED, 460)
+        text(x, top+133, original, 29, 'italic' if original.isascii() else 'sans', MUTED, 460)
         meta = '   '.join(str(item[k]) for k in ('creator', 'year') if item.get(k))
-        text(x, top+169, meta, 23, color=MUTED, width=460)
+        text(x, top+176, meta, 23, color=MUTED, width=460)
         note = item.get('posterNote') or item['reason']
         for size in range(28, 19, -1):
             lines = lines_for(note, font('sans', size), 460)
-            if len(lines) * (size + 8) <= 110:
+            if len(lines) * (size + 11) <= 117:
                 break
         else:
             raise ValueError(f"请缩短《{item['title']}》的 posterNote")
@@ -107,7 +107,7 @@ def render(issue):
                 break
             lines = shorter
         for n, line in enumerate(lines):
-            text(x, top+204+n*(size+8), line, size, color='#34332f')
+            text(x, top+216+n*(size+11), line, size, color='#34332f')
     return poster
 
 

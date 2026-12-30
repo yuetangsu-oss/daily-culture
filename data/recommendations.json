@@ -112,6 +112,62 @@
         }
       ],
       "poster": "assets/posters/2026-12-29-color.jpg"
+    },
+    {
+      "date": "2026-12-30",
+      "number": 3,
+      "theme": "故乡与远方",
+      "items": [
+        {
+          "type": "film",
+          "title": "中央车站",
+          "original": "Central do Brasil",
+          "creator": "沃尔特·塞勒斯",
+          "year": 1998,
+          "region": "巴西",
+          "reason": "一位在里约车站替人写信的退休女教师，陪失去母亲的男孩踏上寻找父亲的旅程。巴西广阔而贫瘠的乡野里，两个陌生人逐渐明白，归属感也可以来自旅途中相互照顾的人。",
+          "source": "https://www.academymuseum.org/programs/detail/central-station-01948af3-8fc9-675b-c526-39251d31f807",
+          "sourceLabel": "电影介绍",
+          "coverAlt": "巴西乡间土路上，一辆旧巴士旁，年长女人和男孩走向远方。",
+          "posterNote": "一老一少踏上巴西乡间的寻亲之旅。\n有时，归属来自途中彼此照顾的人。",
+          "posterTextWidth": 390,
+          "cover": "assets/covers/2026-12-30/film-color.jpg",
+          "coverCredit": "原创彩色影像习作，非实拍或官方封面"
+        },
+        {
+          "type": "book",
+          "title": "回家之路",
+          "original": "Homegoing",
+          "creator": "雅阿·吉亚西",
+          "year": 2016,
+          "region": "加纳 / 美国",
+          "reason": "十八世纪加纳的两位姐妹因奴隶贸易走向截然不同的命运，小说追随她们的后代跨越数百年。它让我想到，一个人对故乡的记忆，可能背负着整个家族从未被讲述的历史。",
+          "source": "https://www.penguinrandomhouse.com/books/533857/homegoing-by-yaa-gyasi/9781101947135/",
+          "sourceLabel": "书籍介绍",
+          "coverAlt": "加纳海岸的石墙旁，一位女子望向大西洋。",
+          "posterNote": "两位加纳姐妹的命运交织数代人生。\n故乡的记忆，也背负着家族的历史。",
+          "posterTextWidth": 390,
+          "cover": "assets/covers/2026-12-30/book-color.jpg",
+          "coverCredit": "原创彩色影像习作，非实拍或官方封面"
+        },
+        {
+          "type": "song",
+          "title": "乡愁",
+          "original": "Sodade",
+          "creator": "Cesária Évora",
+          "year": 1992,
+          "region": "佛得角",
+          "reason": "佛得角歌手塞萨莉亚·埃沃拉在专辑《Miss Perfumado》中演绎了一首关于离乡与思念的莫尔纳歌曲。舒缓的旋律让人感受到，远赴他乡的人怀念的不只是土地，还有再也回不去的时光与人。",
+          "source": "https://african-american-collections.iaamuseum.org/argus/final/ViewRecord.aspx?record=b8fd3697-8e30-43b6-a7ca-793bdf7b3031&template=Object",
+          "sourceLabel": "创作背景",
+          "coverAlt": "佛得角港湾黄昏时分，一把吉他靠在露台木椅上。",
+          "posterNote": "佛得角的歌声里藏着离乡人的思念。\n远方的人，心中总留着一片故土。",
+          "posterTextWidth": 390,
+          "cover": "assets/covers/2026-12-30/song-color.jpg",
+          "coverCredit": "原创彩色影像习作，非实拍或官方封面"
+        }
+      ],
+      "poster": "assets/posters/2026-12-30-color.jpg"
     }
   ]
 }

@@ -168,6 +168,62 @@
         }
       ],
       "poster": "assets/posters/2026-12-30-color.jpg"
+    },
+    {
+      "date": "2026-12-31",
+      "number": 4,
+      "theme": "时间教会我们的事",
+      "items": [
+        {
+          "type": "film",
+          "title": "诗",
+          "original": "시 · Poetry",
+          "creator": "李沧东",
+          "year": 2010,
+          "region": "韩国",
+          "reason": "年迈的美子走进诗歌课堂，学习观察花朵、河流和日常事物，却不得不面对一桩与家人有关的残酷事件。李沧东让我们思考，人在岁月中学会的审美与同情，能否帮助自己看见那些一直被忽略的痛苦。",
+          "source": "https://www.festival-cannes.com/en/f/poetry/",
+          "sourceLabel": "电影介绍",
+          "coverAlt": "韩国小镇的河岸上，一位戴着帽子的年长女子静坐，手中拿着笔记本。",
+          "posterNote": "她在晚年学习写诗，也遇见生活的残酷。\n真正的诗意，是看见美也看见痛苦。",
+          "posterTextWidth": 390,
+          "cover": "assets/covers/2026-12-31/film-color.jpg",
+          "coverCredit": "原创彩色影像习作，非实拍或官方封面"
+        },
+        {
+          "type": "book",
+          "title": "悠悠岁月",
+          "original": "Les Années",
+          "creator": "安妮·埃尔诺",
+          "year": 2008,
+          "region": "法国",
+          "reason": "法国作家安妮·埃尔诺借旧照片、家庭聚餐、商品和流行文化，描绘个人如何与六十年间的社会变迁交织。年末读它很合适：回忆自己的生活时，也能辨认那些塑造了我们、却常常不被察觉的时代力量。（简体中文版：吴岳添译，人民文学出版社。）",
+          "source": "https://www.chinawriter.com.cn/n1/2022/1205/c404092-32580671.html",
+          "sourceLabel": "译者访谈与书籍介绍",
+          "coverAlt": "温暖的老式木桌上，一只手翻看旧照片，旁边放着相机。",
+          "posterNote": "旧照片与日常物件串起六十年记忆。\n每个人的一生，都藏着时代的痕迹。",
+          "posterTextWidth": 390,
+          "cover": "assets/covers/2026-12-31/book-color.jpg",
+          "coverCredit": "原创彩色影像习作，非实拍或官方封面"
+        },
+        {
+          "type": "song",
+          "title": "人生的两面",
+          "original": "Both Sides Now",
+          "creator": "Joni Mitchell（重录版）",
+          "year": 2000,
+          "region": "加拿大",
+          "reason": "推荐琼尼·米切尔在2000年专辑中的管弦乐重录版，而非她年轻时的演唱。经过漫长人生，同一首关于爱、生活与幻灭的歌，被她唱出了更复杂的滋味；成熟或许不是得到确定的答案，而是愿意承认自己的不确定。",
+          "source": "https://www.jonimitchell.com/music/album.cfm?id=22",
+          "sourceLabel": "官方专辑介绍",
+          "coverAlt": "昏暗录音室内，一架复古麦克风与木凳旁，暖光洒在帷幕上。",
+          "posterNote": "同一首歌，三十年之后有了不同重量。\n岁月让我们更懂得接受人生的不确定。",
+          "posterTextWidth": 420,
+          "cover": "assets/covers/2026-12-31/song-color.jpg",
+          "coverCredit": "原创彩色影像习作，非实拍或官方封面"
+        }
+      ],
+      "poster": "assets/posters/2026-12-31-color.jpg"
     }
   ]
 }

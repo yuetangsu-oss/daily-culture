@@ -71,11 +71,7 @@ def render(issue, item, spec, out):
             tx(M,y,line,size,'sans','#35423a');y+=row
         if i<len(lines)-1:y+=gap
     if y>bottom:raise ValueError(f'详情超出底部留白: {y}')
-    # Footer uses compact source names; complete links live next to the image.
-    caption='资料：'+spec['caption']
-    footer=49
-    while font('sans',footer).getlength(caption)>TW:footer-=1
-    tx(M,5320,caption,footer,'sans',MUTED)
+    # Sources live in the archive only; keep the poster footer blank.
     out.parent.mkdir(parents=True,exist_ok=True)
     im.save(out,quality=95,optimize=True,subsampling=0)
     print(out,im.size,'body',size,'end',y)

@@ -2,7 +2,7 @@
 
 这里是面向创作和追溯的资料入口，按日期整理公开推荐内容、原创作品封面、成品海报与小红书文案。
 
-- **[汇总](汇总/README.md)**：一次浏览所有期次、全部文案和全部海报。
+- **[汇总](汇总/README.md)**：一次浏览所有期次、全部文案和全部海报、社交封面与详情图。
 - **[按期查找](汇总/README.md)**：打开任一期的独立资料。
 
 ## 文件结构
@@ -13,12 +13,17 @@ archive/
     README.md       全部期次索引
     全部文案.md     小红书文案合集（倒序）
     全部海报.md     海报预览与原图链接（倒序）
+    全部封面.md     3:4 社交封面（倒序）
+    全部详解.md     三件作品的单独详解（倒序）
   YYYY/MM/YYYY-MM-DD/
     README.md       当期推荐说明、来源、三幅封面和长海报入口
     xiaohongshu.md   当期小红书标题、正文与话题
+    social-cover.jpg   当期3:4社交封面
+    details.json / details.md   详细内容与可核查来源
+    film-detail.jpg / book-detail.jpg / song-detail.jpg   作品详解图
 ```
 
-原始图片统一保存在既有 `assets/covers/YYYY-MM-DD/` 和 `assets/posters/`，不重复存储或移动；源数据仍由 `data/recommendations.json` 管理。每期的目录链接到原图，便于在 GitHub 或 Codex 项目中查看；修改文案时同步更新汇总，Git 提交记录保留变更历史。
+网站作品原图和总览长海报统一保存在既有 `assets/covers/YYYY-MM-DD/` 和 `assets/posters/`，不重复存储或移动；源数据仍由 `data/recommendations.json` 管理。每期的目录链接到原图，便于在 GitHub 或 Codex 项目中查看；修改文案时同步更新汇总，Git 提交记录保留变更历史。
 
 ## 维护规则
 
@@ -29,3 +34,7 @@ archive/
 在这个黄金时代，我们希望用 AI 去发现更多优质而相对小众的文化作品。每天精选一部电影、一本书、一首歌，从别人的故事里体会人间的冷暖，拓展人生阅历，在日积月累中提升自己的审美与品味。
 
 这就是「人间拾光」：每日拾取一点人间的光亮与温情。
+
+## 五图分享套装（2027-01-01 更新）
+
+先放社交封面，后放原总览长海报，再放电影、书籍、音乐三件作品的详解图。短封面及详解作为当期独立新资产保存于每期档案，汇总仅链接原图。旧版总览和各作品原图继续沿用 assets/ 原路径。详见 [社交图集规范](../assets/posters/SOCIAL.md)。同时更新项目根目录 [PROJECT_PROGRESS.md](../PROJECT_PROGRESS.md)，作为 Codex 项目日更入口。

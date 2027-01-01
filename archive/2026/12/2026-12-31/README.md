@@ -2,6 +2,7 @@
 
 日期：2026-12-31
 
+- [社交封面（1080×1440 JPEG）](social-cover.jpg)
 - [小红书标题、正文及话题（复制发布）](xiaohongshu.md)
 - [彩色长海报（原尺寸 JPEG）](../../../../assets/posters/2026-12-31-color.jpg)
 - [返回资产汇总](../../../汇总/README.md)

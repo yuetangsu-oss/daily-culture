@@ -51,25 +51,25 @@ def render(issue, item, spec, out):
     with Image.open(ROOT/item['cover']) as src:
         photo=ImageOps.fit(src.convert('RGB'),(TW,1035),Image.Resampling.LANCZOS,centering=(.5,.5))
         im.paste(photo,(M,840))
-    sections=spec['sections']
-    if len(sections)!=3:raise ValueError('每张详情图必须包含三个内容部分')
-    top=2050; bottom=5200
-    # Large type and balanced inter-section space, not stretched raster text.
-    size=92
-    while size>=76:
-        face=font('sans',size);row=size+33
-        lines=[wrap(s['text'],face,TW) for s in sections]
-        heights=[145+len(ls)*row for ls in lines]
-        if sum(heights)+2*150<=bottom-top:break
+    # Continuous literary prose: no visible categories or headings.
+    paragraphs=spec.get('paragraphs') or [s['text'] for s in spec.get('sections',[])]
+    if not 2 <= len(paragraphs) <= 5:raise ValueError('详解须为自然连贯的2–5个段落')
+    top=2040;bottom=5200
+    size=104
+    while size>=82:
+        face=font('sans',size);row=size+37
+        lines=[wrap(para,face,TW) for para in paragraphs]
+        heights=[len(ls)*row for ls in lines]
+        if sum(heights)+(len(lines)-1)*110<=bottom-top:break
         size-=1
-    if size<76:raise ValueError('详情太长，请精简文字，保障手机可读性')
-    gap=(bottom-top-sum(heights))//2
+    if size<82:raise ValueError('详情过长，请精简文字，保障手机可读性')
+    # Maintain comfortable, natural paragraph spacing; extra paper stays at the end.
+    gap=min(205,(bottom-top-sum(heights))//(len(lines)-1))
     y=top
-    for i,(s,ls) in enumerate(zip(sections,lines)):
-        tx(M,y,s['heading'],90,'serif',INK);y+=145
+    for i,ls in enumerate(lines):
         for line in ls:
             tx(M,y,line,size,'sans','#35423a');y+=row
-        if i<2:y+=gap
+        if i<len(lines)-1:y+=gap
     if y>bottom:raise ValueError(f'详情超出底部留白: {y}')
     # Footer uses compact source names; complete links live next to the image.
     caption='资料：'+spec['caption']

@@ -7,6 +7,16 @@
 - [彩色长海报（原尺寸 JPEG）](../../../../assets/posters/2026-12-31-color.jpg)
 - [返回资产汇总](../../../汇总/README.md)
 
+## 五张分享图（按发布顺序）
+
+1. [封面](social-cover.jpg)
+2. [三件作品总览](../../../../assets/posters/2026-12-31-color.jpg)
+3. [电影详解](film-detail.jpg)
+4. [书籍详解](book-detail.jpg)
+5. [音乐详解](song-detail.jpg)
+
+[详解全文、荣誉与来源](details.md)
+
 ## 当期推荐与作品封面
 
 ### 电影｜《诗》

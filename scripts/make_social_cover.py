@@ -43,7 +43,7 @@ with Image.open(root/'assets/brand/light-vignette.png') as art:
  im.paste(mark,(855,172),mark)
 tx(540,183,'人间拾光',142,'serif',ink,'center',8)
 tx(540,354,'每日拾取一点人间的光亮与温情',49,'serif',ink,'center',1)
-tx(540,477,'AI 优选小众书影音  每日一影一书一歌',48,'sans',ink,'center')
+tx(540,477,'优选小众书影音  每日一影一书一歌',48,'sans',ink,'center')
 with Image.open(photo_path) as src:
  photo=ImageOps.fit(src.convert('RGB'),(944,690),Image.Resampling.LANCZOS,centering=(crop_x,.5))
  overlay=Image.new('L',photo.size)

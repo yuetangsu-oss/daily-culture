@@ -20,7 +20,7 @@ archive/
     xiaohongshu.md   当期小红书标题、正文与话题
     social-cover.jpg   当期3:4社交封面
     details.json / details.md   详细内容与可核查来源
-    film-detail.jpg / book-detail.jpg / song-detail.jpg   作品详解图
+    film-detail.jpg / book-detail.jpg / song-detail.jpg   作品详解长图（与总览同为2160×5472）
 ```
 
 网站作品原图和总览长海报统一保存在既有 `assets/covers/YYYY-MM-DD/` 和 `assets/posters/`，不重复存储或移动；源数据仍由 `data/recommendations.json` 管理。每期的目录链接到原图，便于在 GitHub 或 Codex 项目中查看；修改文案时同步更新汇总，Git 提交记录保留变更历史。

@@ -10,6 +10,7 @@
 - `data/recommendations.json`：各期唯一数据源，日期/期号递增，每期恰好 film/book/song 三个推荐，旧期保留。
 - `assets/brand/gathering-light-color.jpg`：人间拾光品牌封面。墨绿暗部与暖金色光束，保留原黑白版归档。
 - `assets/covers/YYYY-MM-DD/`：作品封面，首页显示 16:9 横图。
+- `archive/YYYY/MM/YYYY-MM-DD/`：每期独立资产档案（推荐说明、原始图片入口、`xiaohongshu.md`）。`archive/汇总/`：全部期次索引、文案合集、海报预览；每期与新推荐原子更新。详见 [资产档案](archive/README.md)。
 - `design/`、`style.css`、`assets/design/`：独立的视觉札记及九幅黑白摄影示例；首页改动不应影响此页。
 - `scripts/make_poster.py`、`assets/posters/`：后续各期沿用已定稿的宽幅摄影版，见 [海报规范](assets/posters/README.md)。刊名右侧保留透明光影小图，海报不排每日主题。每期只生成当天的海报，未经要求不改旧期。
 

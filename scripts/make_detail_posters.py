@@ -63,12 +63,36 @@ def render(issue, item, spec, out):
         if sum(heights)+(len(lines)-1)*110<=bottom-top:break
         size-=1
     if size<82:raise ValueError('详情过长，请精简文字，保障手机可读性')
+    def draw_body_line(line,y,justify):
+        if not justify:
+            tx(M,y,line,size,'sans','#35423a')
+            return
+        face=font('sans',size)
+        # Distribute tracking across glyphs, with a slightly smaller increment
+        # inside Latin words; wrapping still keeps words and numbers intact.
+        chars=list(line)
+        if len(chars)<2:
+            tx(M,y,line,size,'sans','#35423a')
+            return
+        advance=face.getlength(line)
+        remaining=max(0,TW-advance)
+        baseline=y-face.getbbox(line,anchor='ls')[1]
+        def latin(c):
+            return bool(re.fullmatch(r"[A-Za-zÀ-ÖØ-öø-ÿ0-9]",c))
+        weights=[.65 if latin(a) and latin(b) else 1.0 for a,b in zip(chars,chars[1:])]
+        total=sum(weights)
+        prefix=''; offset=0.0
+        for i,c in enumerate(chars):
+            x=M+face.getlength(prefix)+remaining*offset/total
+            d.text((x,baseline),c,font=face,fill='#35423a',anchor='ls')
+            prefix+=c
+            if i<len(weights):offset+=weights[i]
     # Maintain comfortable, natural paragraph spacing; extra paper stays at the end.
     gap=min(205,(bottom-top-sum(heights))//(len(lines)-1))
     y=top
     for i,ls in enumerate(lines):
-        for line in ls:
-            tx(M,y,line,size,'sans','#35423a');y+=row
+        for j,line in enumerate(ls):
+            draw_body_line(line,y,j<len(ls)-1);y+=row
         if i<len(lines)-1:y+=gap
     if y>bottom:raise ValueError(f'详情超出底部留白: {y}')
     # Sources live in the archive only; keep the poster footer blank.

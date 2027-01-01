@@ -1,0 +1,63 @@
+{
+  "film": {
+    "display_original": "The Lunchbox",
+    "meta": "里特什·巴特拉 导演 / 2013 印度、法国、德国",
+    "sources": [
+      [
+        "索尼影业｜作品与戛纳影评人周观众奖",
+        "https://www.sonypictures.com/corp/press_releases/2013/05_13/052413_lunchbox.html"
+      ],
+      [
+        "索尼经典电影｜原始发行资料",
+        "https://www.sonyclassics.com/thelunchbox/home/presskit/thelunchbox_presskit.pdf"
+      ]
+    ],
+    "paragraphs": [
+      "孟买的中午，年轻主妇伊拉将精心做好的饭菜装进一层层不锈钢餐盒，希望为渐渐疏远的婚姻添一点温度。没想到，一次少见的配送错误，让午餐送到了即将退休的鳏夫萨扬手中。一张夹在饭盒里的纸条，从此成了两个陌生人交换心事的起点。",
+      "导演里特什·巴特拉在故乡孟买拍摄了这部2013年的电影。它在当年的戛纳电影节影评人周获得观众选择奖（Grand Rail d’Or）。电影没有急着为两个人安排一个浪漫的结局，而是耐心地让他们透过饭菜的味道、偶尔的抱怨和不经意的分享，逐渐看见对方生活的轮廓。",
+      "在喧闹的城市里，陌生人擦肩而过，本来不必有任何交集。这部电影却让人记住了午餐盒之外的东西：一份被认真品尝的饭菜，一句被认真阅读的话。也许许多时候，我们最需要的并不是有人替自己改变人生，而是有人终于听见了自己。"
+    ]
+  },
+  "book": {
+    "display_original": "The House on Mango Street",
+    "meta": "桑德拉·希斯内罗丝 / 1984 美国",
+    "sources": [
+      [
+        "企鹅兰登｜作品档案",
+        "https://www.penguinrandomhouse.com/books/27844/the-house-on-mango-street-by-sandra-cisneros/"
+      ],
+      [
+        "企鹅兰登｜四十周年纪念版",
+        "https://www.penguinrandomhouse.com/books/746439/the-house-on-mango-street-by-sandra-cisneros-introduction-by-john-phillip-santos/"
+      ]
+    ],
+    "paragraphs": [
+      "芝加哥的芒果街上，女孩埃斯佩朗莎住进一所并不如想象中漂亮的房子。她望着窗户、街坊与附近的女人们，也察觉到贫穷、性别与族裔身份怎样约束着一个人的人生。她开始渴望一间真正属于自己的屋子，那里不只可以居住，也可以让她安静地写作。",
+      "1984年，桑德拉·希斯内罗丝将这些小故事写成《芒果街上的小屋》。她以简洁而有诗意的片段写下成长，给许多鲜少出现在文学中心的声音留下位置。小说被译成多种语言，进入学校与大学的阅读书目。2025年，希斯内罗丝还获得美国国家书评人协会终身成就奖。",
+      "女孩不断认识自己的街道、自己的声音和想要去往的地方，却无法忘记那些仍留在原地的人。读这本薄薄的小说，会让人想起曾经的自己：在一方小小的天地里，第一次意识到世界如此辽阔，也第一次明白，离开与牵挂原来可以同时存在。"
+    ]
+  },
+  "song": {
+    "display_original": "Freight Train",
+    "meta": "伊丽莎白·科顿 原唱 / 1958 美国民谣",
+    "sources": [
+      [
+        "史密森尼 Folkways｜1958年首张专辑",
+        "https://folkways.si.edu/elizabeth-cotten/folksongs-and-instrumentals-with-guitar"
+      ],
+      [
+        "美国国会图书馆｜2007年国家录音登记档案",
+        "https://blogs.loc.gov/folklife/2015/04/more-afc-recordings-on-the-national-recording-registry/"
+      ],
+      [
+        "摇滚名人堂｜2022年入选",
+        "https://library.rockhall.com/elizabeth_cotten"
+      ]
+    ],
+    "paragraphs": [
+      "北卡罗来纳州的铁路旁，童年的伊丽莎白·科顿听着列车不断驶过。大约十二岁时，她便写下了《Freight Train》。由于习惯左手演奏，她把普通吉他倒过来弹，渐渐形成一种独特的指弹方式。成年后她长年从事家务劳动，直到晚年才真正把这些歌交给广大的听众。",
+      "1958年，包含这首歌早期录音的首张专辑发行。美国国会图书馆于2007年将相关专辑录音列入国家录音登记名录；2022年，科顿以早期影响力类别入选摇滚名人堂。这位不曾接受正规音乐训练的女性，用自己的方式影响了几代音乐人。",
+      "科顿的录音没有炫目的舞台效果，只有温和的声音与清澈的拨弦。却让人不由自主地想起，那些在人生某个时期被收进抽屉的梦想，未必真的消失了。它们也许只是在等待一次恰好的相遇，等待另一个人终于安静下来，愿意听一听。"
+    ]
+  }
+}

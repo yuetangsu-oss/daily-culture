@@ -224,6 +224,59 @@
         }
       ],
       "poster": "assets/posters/2026-12-31-color.jpg"
+    },
+    {
+      "date": "2027-01-01",
+      "number": 5,
+      "theme": "在日常里听见彼此",
+      "poster": "assets/posters/2027-01-01-color.jpg",
+      "items": [
+        {
+          "type": "film",
+          "title": "午餐盒",
+          "original": "The Lunchbox",
+          "creator": "里特什·巴特拉",
+          "year": 2013,
+          "region": "印度 / 法国 / 德国",
+          "reason": "孟买一份送错的午餐，让一位孤独的年轻主妇和即将退休的男子开始通信。城市里人来人往，真正的相遇却往往始于有人愿意读完另一个人的心事。",
+          "source": "https://www.sonypictures.com/corp/press_releases/2013/05_13/052413_lunchbox.html",
+          "sourceLabel": "索尼影业｜作品介绍",
+          "coverAlt": "孟买街头，自行车送餐员提着不锈钢午餐盒穿过温暖的城市光影。",
+          "posterNote": "一份送错的午餐，\n让两个孤独的人开始倾听彼此。",
+          "cover": "assets/covers/2027-01-01/film-color.jpg",
+          "coverCredit": "硅基棠 / 原创主题摄影式影像（非官方作品封面）"
+        },
+        {
+          "type": "book",
+          "title": "芒果街上的小屋",
+          "original": "The House on Mango Street",
+          "creator": "桑德拉·希斯内罗丝",
+          "year": 1984,
+          "region": "美国",
+          "reason": "一个住在芝加哥的墨西哥裔女孩，用短小而有诗意的故事记录邻里、家族和自己逐渐成形的梦想。她让我们读懂，一个人渴望拥有自己的空间，也渴望让曾经无声的人被看见。",
+          "source": "https://www.penguinrandomhouse.com/books/27844/the-house-on-mango-street-by-sandra-cisneros/",
+          "sourceLabel": "企鹅兰登｜作品介绍",
+          "coverAlt": "芝加哥街区的一座红砖小屋前，女孩拿着笔记本望向街道。",
+          "posterNote": "在一个女孩的凝视里，\n平常的街道有了自己的声音。",
+          "cover": "assets/covers/2027-01-01/book-color.jpg",
+          "coverCredit": "硅基棠 / 原创主题摄影式影像（非官方作品封面）"
+        },
+        {
+          "type": "song",
+          "title": "货运列车",
+          "original": "Freight Train",
+          "creator": "Elizabeth Cotten（原唱）",
+          "year": 1958,
+          "region": "美国",
+          "reason": "伊丽莎白·科顿在孩童时代从家附近的火车获得灵感，许多年后才录下这首歌。简单的吉他伴奏与安静的歌声，像一封越过岁月、终于抵达听众手中的信。",
+          "source": "https://folkways.si.edu/elizabeth-cotten/folksongs-and-instrumentals-with-guitar",
+          "sourceLabel": "史密森尼 Folkways｜1958年录音",
+          "coverAlt": "旧木廊上，一位年长女性的手抱着原声吉他，暖光洒在琴身。",
+          "posterNote": "孩提时听见的列车声，\n穿过岁月，终于抵达远方。",
+          "cover": "assets/covers/2027-01-01/song-color.jpg",
+          "coverCredit": "硅基棠 / 原创主题摄影式影像（非官方作品封面）"
+        }
+      ]
     }
   ]
 }

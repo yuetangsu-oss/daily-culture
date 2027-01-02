@@ -1,0 +1,72 @@
+{
+  "film": {
+    "display_original": "Paterson",
+    "meta": "Jim Jarmusch（吉姆·贾木许）导演 / 2016 美国",
+    "genre": "剧情 / 喜剧 / 爱情",
+    "sources": [
+      [
+        "戛纳电影节｜作品与主竞赛档案",
+        "https://www.festival-cannes.com/en/f/paterson/"
+      ],
+      [
+        "戛纳电影节｜七天的生活",
+        "https://www.festival-cannes.com/en/2016/seven-days-in-the-life-of-paterson/"
+      ],
+      [
+        "影片发行商 Métropole Films｜题材分类",
+        "https://www.metropolefilms.com/index.php/filmlink?id=3bb85b3f-8ed5-4d91-988f-c997f839cd8f&lang=EN"
+      ]
+    ],
+    "paragraphs": [
+      "在美国新泽西州，有座城市叫帕特森。每天清晨，一个也叫帕特森的男人醒来，看看腕表，走去开公交车。离发车还有几分钟，他坐在方向盘后面，摊开一本小小的笔记簿。",
+      "吉姆·贾木许把这部入围二〇一六年戛纳电影节主竞赛的电影，拍成了整整一周的日子。车窗外的街景一再经过，身后乘客换了一拨又一拨。到了午休，他坐在瀑布前吃饭，早晨在家里看见的一盒火柴，竟也有了写进情诗的理由。",
+      "我喜欢他和劳拉谈起彼此爱好的样子。她今天想做纸杯蛋糕，明天又想弹吉他，他每回都听得认真。她也总惦记着那些只写在本子上的诗，催他去复印一份。一个人悄悄写下的几行字，在另一个人心里，已经珍贵到怕弄丢了。"
+    ]
+  },
+  "book": {
+    "display_original": "Ein ganzes Leben",
+    "meta": "Robert Seethaler（罗伯特·泽塔勒）著 / 2014 奥地利 · 德语原作",
+    "sources": [
+      [
+        "国际布克奖｜2016 短名单",
+        "https://thebookerprizes.com/the-booker-library/books/a-whole-life"
+      ],
+      [
+        "麦克米伦｜英文版作品介绍",
+        "https://us.macmillan.com/books/9780374715373/awholelife/"
+      ],
+      [
+        "都柏林文学奖｜作品资料",
+        "https://dublinliteraryaward.ie/the-library/books/a-whole-life/"
+      ]
+    ],
+    "paragraphs": [
+      "山谷里天黑得早。安德烈亚斯想向玛丽求婚，请了几个朋友上山。等暮色漫过山坡，他们把火依次点起来。站在山下，便能看见一个发亮的名字。",
+      "这个不大说话的男人，小时候被送到阿尔卑斯山里，长大后靠一双手讨生活。他参与架设缆车，把沉重的材料一点点运上山。后来，游客坐在车厢里，只需短短几分钟，就能越过他曾经走得那样辛苦的路。",
+      "奥地利作家罗伯特·泽塔勒用很薄的一本书，写完了山里人的一生。夏洛特·柯林斯翻译的英译本入围了二〇一六年国际布克奖短名单。读到后来，许多年有时翻一页就过去了，偏偏到了那天黄昏，我舍不得往下翻。还想陪玛丽多站一会儿，等眼睛慢慢认出山上的每一个字母。"
+    ]
+  },
+  "song": {
+    "display_original": "The Parting Glass",
+    "meta": "UCD Choral Scholars（都柏林大学合唱团） / 2013 爱尔兰 · 现场录制",
+    "sources": [
+      [
+        "合唱团官方｜2013年4月7日录制及编配信息",
+        "https://www.youtube.com/watch?v=eisW0skJ9fU"
+      ],
+      [
+        "爱尔兰传统音乐档案馆｜同名唱片目录",
+        "https://itmacatalogues.ie/Portal/Default/en-GB/RecordView/Index/44575"
+      ],
+      [
+        "合唱团官方网站｜组合简介",
+        "https://www.ucdchoralscholars.ie/about"
+      ]
+    ],
+    "paragraphs": [
+      "一桌人吃完饭，最难散的往往是门口那几分钟。外套已经穿好，手也搭上了门把，忽然又想起一件小事，大家便停下来，再聊一会儿。每次听这首歌，我都会想起这段多出来的时间。",
+      "这首在苏格兰和爱尔兰传唱的老歌，常在聚会将散时唱起。二〇一三年四月七日，都柏林大学合唱团在校内纪念堂录下了德斯蒙德·厄利编配的版本。爱尔兰传统音乐档案馆的目录里，也能找到合唱团同年发行的同名唱片。",
+      "戴上耳机，试着先听领唱，再去找藏在后面的低声部。一个人的声音渐渐被许多人的呼吸托住，仿佛门口那几个已经转过身去的朋友，听到有人开口，又一齐回过头来。等最后一点回声落下，忽然很想给刚刚分别的人发条消息，问一句，到家了吗？"
+    ]
+  }
+}

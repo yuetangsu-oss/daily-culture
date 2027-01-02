@@ -48,13 +48,22 @@ def render(issue, item, spec, out):
     sz=65
     while font('sans',sz).getlength(meta)>TW and sz>1:sz-=1
     tx(M,686,meta,sz,'sans',MUTED)
+    genre=spec.get('genre') if kind=='film' else None
+    if not genre and kind=='film' and item.get('genre'):
+        genre=' / '.join(item['genre']) if isinstance(item['genre'],list) else item['genre']
+    photo_top=960 if genre else 840
+    if genre:
+        if isinstance(genre,list):genre=' / '.join(genre)
+        gs=62
+        while font('sans',gs).getlength('题材｜'+genre)>TW and gs>38:gs-=1
+        tx(M,806,'题材｜'+genre,gs,'sans',INK)
     with Image.open(ROOT/item['cover']) as src:
         photo=ImageOps.fit(src.convert('RGB'),(TW,1035),Image.Resampling.LANCZOS,centering=(.5,.5))
-        im.paste(photo,(M,840))
+        im.paste(photo,(M,photo_top))
     # Continuous literary prose: no visible categories or headings.
     paragraphs=spec.get('paragraphs') or [s['text'] for s in spec.get('sections',[])]
     if not 2 <= len(paragraphs) <= 5:raise ValueError('详解须为自然连贯的2–5个段落')
-    top=2040;bottom=5200
+    top=2160 if genre else 2040;bottom=5200
     size=104
     while size>=82:
         face=font('sans',size);row=size+37

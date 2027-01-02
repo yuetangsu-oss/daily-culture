@@ -277,6 +277,64 @@
           "coverCredit": "硅基棠 / 原创主题摄影式影像（非官方作品封面）"
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "number": 6,
+      "theme": "我们怎样记住一天",
+      "poster": "assets/posters/2027-01-02-color.jpg",
+      "items": [
+        {
+          "type": "film",
+          "title": "帕特森",
+          "original": "Paterson",
+          "creator": "Jim Jarmusch（吉姆·贾木许）",
+          "year": 2016,
+          "region": "美国",
+          "genre": [
+            "剧情",
+            "喜剧",
+            "爱情"
+          ],
+          "reason": "一位公交车司机每天沿着相同的路线行驶，在乘客的闲谈、厨房里的火柴盒和午后的瀑布旁寻找诗意。那些我们习以为常的日子，原来也有许多值得写下来的瞬间。",
+          "source": "https://www.festival-cannes.com/en/f/paterson/",
+          "sourceLabel": "戛纳电影节｜作品档案",
+          "coverAlt": "傍晚的公交车厢，暖光透过窗玻璃洒在座位上的笔记本。",
+          "posterNote": "公交车每天沿着同一路走，\n他在乘客的闲谈里，听见了新的诗句。",
+          "cover": "assets/covers/2027-01-02/film-color.jpg",
+          "coverCredit": "原创彩色影像习作，非实拍或官方封面；由已交付的详解原图无字照片区域提取存档"
+        },
+        {
+          "type": "book",
+          "title": "一生如寄",
+          "original": "Ein ganzes Leben",
+          "creator": "Robert Seethaler（罗伯特·泽塔勒）",
+          "year": 2014,
+          "region": "奥地利",
+          "reason": "一个沉默寡言的男人，在阿尔卑斯山谷里度过了漫长的一生。他曾请朋友在暮色中点亮心爱之人的名字。许多年过去，山川与村庄都换了模样，有些黄昏却永远留在了记忆里。",
+          "source": "https://thebookerprizes.com/the-booker-library/books/a-whole-life",
+          "sourceLabel": "国际布克奖｜作品档案",
+          "coverAlt": "阿尔卑斯山谷的木屋亮着一扇窗，傍晚的山坡与村庄在远处。",
+          "posterNote": "沉默的山里人想向心上人求婚，\n便请朋友在暮色里，点亮她的名字。",
+          "cover": "assets/covers/2027-01-02/book-color.jpg",
+          "coverCredit": "原创彩色影像习作，非实拍或官方封面；由已交付的详解原图无字照片区域提取存档"
+        },
+        {
+          "type": "song",
+          "title": "离别之杯",
+          "original": "The Parting Glass",
+          "creator": "UCD Choral Scholars（都柏林大学合唱团）",
+          "year": 2013,
+          "region": "爱尔兰",
+          "reason": "一首在苏格兰和爱尔兰传唱的古老民谣，常在人们聚会散场时唱起。当独唱渐渐融入和声，那些曾经围坐在一起的人，仿佛又回到了灯火温暖的桌前。推荐2013年4月7日校内纪念堂录制的合唱版。",
+          "source": "https://www.youtube.com/watch?v=eisW0skJ9fU",
+          "sourceLabel": "合唱团官方｜2013年合唱录制资料",
+          "coverAlt": "雨夜的木桌上留着杯子和烛光，一旁是小提琴盒。",
+          "posterNote": "散席时，独唱渐渐有了和声。\n一声晚安，要用这么多人的声音才说得完。",
+          "cover": "assets/covers/2027-01-02/song-color.jpg",
+          "coverCredit": "原创彩色影像习作，非实拍或官方封面；由已交付的详解原图无字照片区域提取存档"
+        }
+      ]
     }
   ]
 }
